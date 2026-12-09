@@ -18,7 +18,12 @@
   1S 7+ HCP, 4+♠
   1N 7-11 HCP, no 4M
   2C 12+ HCP, 5+♣
-  2D 
+  2D 10+ HCP, 4+♦, no 4M, forcing to 3♦
+  2H 6-10 HCP, 5+♠ 4+ ♥
+  2S 
+  2N
+  3C
+  3D
 1H 12-17 HCP, 5+♥
 1S 12-17 HCP, 5+♠
 1N 15-17 HCP, semibalanced, possible 5M or 6(7)m
