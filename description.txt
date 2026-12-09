@@ -2477,5 +2477,5 @@ p 13+ PC, any distribution (but see 2♦ opening)
 3c constructive preempt
 3d constructive preempt
 3h preempt
-3s preempt
+3s preempt testing if this works
 3n minor 7+-card with AKQJ, no honours highers than J aside (excluding single Qs)
