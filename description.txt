@@ -23,25 +23,33 @@
 		2H 12-14 HCP, 4♥
 		2S 
 		2N 18+ HCP, no 3♥
-		3C 18+ HCP, 
-		3D
-		3H
-		3S 
-		3N
-		4C 
+		3C 
+		3D 18+ HCP, 6+♦
+		3H 15-16 HCP, 4414 or 4♥, 5+♣
+			3S asking
+				3N 
+				4C 
+				4D 
+				4H 4414
+		3S 16-17 HCP, ♠ shortness, 4♥, 5+♣
+		3N 15-17 HCP, solid 6+♣, to play
+		4C 16-17 HCP, ♦ shortness, 4♥, 5+♣
+		4D 16-17 HCP, 4414
 	1S 7+ HCP, 4+♠
-		1N
-		2C
-		2D
-		2H
-		2S
-		2N
-		3C
-		3D
-		3H
-		3S 
-		3N
-		4C 
+		1N 12-14 HCP, no 4♠
+		2C 15+ HCP, 5+♣
+		2D 18+ HCP, 3+♠, asking
+		2H 18+ HCP, 5+♥
+		2S 12-14 HCP, 4♠
+		2N 18+ HCP, no 3♠
+		3C 
+		3D 18+ HCP, 6+♦
+		3H 
+		3S 15-16 HCP, 4414 or 4♠, 5+♣
+		3N 15-17 HCP, solid 6+♣, to play
+		4C 16-17 HCP, ♦ shortness, 4♠, 5+♣
+		4D 16-17 HCP, 4414
+		4H 16-17 HCP, ♥ shortness, 4♠, 5+♣
 	1N 7-11 HCP, balanced, no 4M
 		2C
 		2D
@@ -267,7 +275,7 @@
 	2N 
 	3C 6+♣, 2 out of 3 top ♣ honours, invitational
 	3D 6+♦, 2 out of 3 top ♦ honours, invitational
-	3H 
+	3H 6+♥, invitational
 	3S preemptive
 	3N any splinter, 10-12 HCP
 	4C ♣ splinter, 12-14 HCP
@@ -356,20 +364,58 @@
 	4H
 	4S
 2H (5)6♥, preemptive
-	2S
-	2N
-	3C
-	3D
-	3H
-	3S
-	3N
-	4C
-	4D
-	4H
-	4S
+	2S natural, not forcing 
+	2N asking for values
+		3C ♣ values, extras
+			3D natural
+			4C natural
+		3D ♦ values, extras
+			4C natural
+			4D natural
+		3H minimum
+			4C natural
+			4D natural
+		3S ♠ values, extras
+			4C natural
+			4D natural
+		3N very good suit
+			4C natural
+			4D natural
+	3C asking for shortness
+		3D no shortness
+		3H ♣ shortness
+		3S ♦ shortness
+		3N ♠ shortness
+	3D ♥ support, invitational 
+	3H preemptive
+	3S splinter
+	3N to play
+	4C splinter
+	4D splinter
+	4H to play
+	4S to play
 2S (5)6♠, preemptive
-	2N
-	3C
+	2N asking for values
+		3C ♣ values, extras
+			3D natural
+			4C natural
+		3D ♦ values, extras
+			4C natural
+			4D natural
+		3H ♥ values, extras
+			4C natural
+			4D natural
+		3S minimum
+			4C natural
+			4D natural
+		3N very good suit
+			4C natural
+			4D natural
+	3C asking for shortness
+		3D no shortness
+		3H ♣ shortness
+		3S ♦ shortness
+		3N ♥ shortness
 	3D 5+♥, at least invitational
 		3H (1)2♥, not forcing
 		3S ♥ shortness, not forcing
