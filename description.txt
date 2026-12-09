@@ -1,5 +1,5 @@
 1C 1) 12-14 HCP, balanced OR 2) 15+HCP, 5+♣ OR 3) 18+ HCP any OR 4) 12-17 HCP, 4414
-  1D 1) 0-7 HCP, any OR 2) 8-11 HCP, 54+♣♦ OR 3) 8-11 HCP, 6+♣/♦ OR 16-17 HCP balanced, no 4M, no 5m
+	1D 1) 0-7 HCP, any OR 2) 8-11 HCP, 54+♣♦ OR 3) 8-11 HCP, 6+♣/♦ OR 16-17 HCP balanced, no 4M, no 5m
   1H 7+ HCP, 4+♥
   1S 7+ HCP, 4+♠
   1N 7-11 HCP, balanced, no 4M
@@ -38,3 +38,4 @@
 3S (6)7♠, preemptive
 3N solid 7+card minor, no outside Qs, Ks, As
 7N ♣  ♦  ♥  ♠
+	
