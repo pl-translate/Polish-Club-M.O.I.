@@ -1,4 +1,5 @@
-1C 1) 12-14 HCP, balanced OR 2) 15+HCP, 5+♣ OR 3) 18+ HCP any OR 4) 12-17 HCP, 4414
+&Polish Club - Jakub Andruszkiewicz and Dominik Rajtar
+1C 1) 12-14 HCP, balanced OR 2) 15+ HCP, 5+♣ OR 3) 18+ HCP any OR 4) 12-17 HCP, 4414
 	1D 1) 0-7 HCP, any OR 2) 8-11 HCP, 54+♣♦ OR 3) 8-11 HCP, 6+♣/♦ OR 16-17 HCP balanced, no 4M, no 5m
 		1H (3)4+♥
 		1S (3)4+♠
@@ -17,12 +18,12 @@
 	1H 7+ HCP, 4+♥
 		1S 4+♠, no 4♥
 		1N 12-14 HCP, no 4♠, no 4♥
-		2C 15+HCP, 5+♣
-		2D 18+HCP, 3+♥, asking
+		2C 15+ HCP, 5+♣
+		2D 18+ HCP, 3+♥, asking
 		2H 12-14 HCP, 4♥
 		2S
 		2N 18+ HCP, no 3♥
-		3C
+		3C 18+ HCP, 
 		3D
 		3H
 		3S 
@@ -199,7 +200,7 @@
 		3S 
 		3N
 		4C 
-	2C 12+HCP, no 5♠
+	2C 12+ HCP, no 5♠
 		2D
 		2H
 		2S
@@ -244,7 +245,7 @@
 		3S 
 		3N
 		4C 
-	2C 12+HCP, no 5♥
+	2C 12+ HCP, no 5♥
 		2D
 		2H
 		2S
@@ -255,7 +256,7 @@
 		3S 
 		3N
 		4C 
-	2D 12+HCP, 5+♥
+	2D 12+ HCP, 5+♥
 		2H
 		2S
 		2N
@@ -279,20 +280,23 @@
 	4S preemptive
 1N 15-17 HCP, semibalanced, possible 5M or 6(7)m
 	2C Stayman
-		2D
-		2H
-		2S
+		2D no 4M
+		2H 4♥
+		2S 4♠, no 4♥
 	2D 5+♥
-		2H
-		2S
-		2N
-		3C
-		3D
-		3H
-		3S 
-		3N
-		4C 
+		2H no 4♥ unless 3433
+		2S 2♠, 4+♥
+		2N 2♦, 4+♥
+		3C 2♣, 4+♥, maximum
+		3D no such bid
+		3H 2♣, 4+♥, minimum
 	2H 5+♠
+		2S no 4♠ unless 3433
+		2N 2♥, 4+♠
+		3C 2♣, 4+♠
+		3D 2♦, 4+♠, maximum
+		3H no such bid
+		3S 2♦, 4+♠, minimum
 	2S 1) balanced, no 4M, invitational OR 2) minors 55+
 	2N 6+♣
 	3C 6+♦
@@ -306,15 +310,14 @@
 	4S ♠
 2C 11-14 HCP, 5+♣4M or 6+♣
 	2D asking
-		2H
-		2S
-		2N
-		3C
-		3D
-		3H
-		3S 
-		3N
-		4C 
+		2H 4♥
+		2S 4♠
+		2N 6+♣, no 4M, no shortness
+		3C 6+♣, no 4M, some shortness
+		3D 6+♣, 4♦, extras
+		3H 6+♣, 4♥, extras
+		3S 6+♣, 4♠, extras
+		3N 2227, good suit
 	2H 5+♥, not forcing
 	2S 5+♠, not forcing
 	2N 1) 3+♣, preemptive OR 2) some 55+ twosuiter
