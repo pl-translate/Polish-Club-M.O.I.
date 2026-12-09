@@ -3,7 +3,7 @@
 	1H 7+ HCP, 4+♥
 	1S 7+ HCP, 4+♠
 	1N 7-11 HCP, balanced, no 4M
-  	2C 12+ HCP, 5+♦
+	2C 12+ HCP, 5+♦
 	2D 12+ HCP, 5+♣
 	2H 6-10 HCP, 5+♠ 4+ ♥
 	2S balanced, no 4M, invitational or 18+ HCP
@@ -25,6 +25,21 @@
 	3C
 	3D
 1H 12-17 HCP, 5+♥
+	1S
+	1N
+	2C
+	2D
+	2H
+	2S
+	2N
+	3C
+	3D
+	3H
+	3S
+	3N
+	4C
+	4D
+	4H
 1S 12-17 HCP, 5+♠
 1N 15-17 HCP, semibalanced, possible 5M or 6(7)m
 2C 11-14 HCP, 5+♣4M or 6+♣
