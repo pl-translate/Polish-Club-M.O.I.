@@ -338,7 +338,15 @@
 			3C 
 			3D asking, game forcing
 				3H 3226
+					3S ♠
+					3N to play
+					4C ♣
+					4D ♦
 				3S 2326
+					3N to play
+					4C ♥
+					4D ♦
+					4H ♦
 				3N 2236/2227
 		3C 6+♣, no 4M, some shortness
 			3D asking, game forcing
@@ -475,5 +483,4 @@
 3H (6)7♥, preemptive
 3S (6)7♠, preemptive
 3N solid 7+card minor, no outside Qs, Ks, As
-7N ♣  ♦  ♥  ♠
-	
+7N ♣  ♦  ♥  ♠	
