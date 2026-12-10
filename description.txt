@@ -331,9 +331,33 @@
 2C 11-14 HCP, 5+♣4M or 6+♣
 	2D asking
 		2H 4♥
+			2S asking, game forcing
 		2S 4♠
+			2N asking, game forcing
 		2N 6+♣, no 4M, no shortness
+			3C 
+			3D asking, game forcing
+				3H 3226
+				3S 2326
+				3N 2236/2227
 		3C 6+♣, no 4M, some shortness
+			3D asking, game forcing
+				3H ♥ shortness
+					3S ♠
+					3N to play
+					4C ♣
+					4D ♦
+				3S ♠ shortness
+					3N to play 
+					4C ♥
+					4D ♦
+					4H cue bid on ♣
+					4S cue bid on ♣
+				3N ♦ shortness
+					4C ♥
+					4D ♠
+					4H cue bid on ♣
+					4S cue bid on ♣
 		3D 6+♣, 4♦, extras
 		3H 6+♣, 4♥, extras
 		3S 6+♣, 4♠, extras
