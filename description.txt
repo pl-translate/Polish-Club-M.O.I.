@@ -372,7 +372,7 @@
 		3N 2227, good suit, extras
 	2H 5+♥, not forcing
 	2S 5+♠, not forcing
-	2N 1) 3+♣, preemptive OR 2) some 55+ twosuiter
+	2N 1) 3+♣, preemptive OR 2) some 55+ two-suiter
 	3C 3+♣, no 4M, invitational
 	3D 6+♦, game forcing
 		3H values or cue bid
