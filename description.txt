@@ -456,7 +456,7 @@
 					4C ♥
 					4D ♦
 					4H ♥ cue bid on ♣
-					4H ♠ cue bid on ♣
+					4S ♠ cue bid on ♣
 				3N 2236/2227
 					4C ♣
 					4D ♦
