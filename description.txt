@@ -23,9 +23,20 @@
 		2C 15+ HCP, 5+♣
 		2D 18+ HCP, 3+♥, asking
 		2H 12-14 HCP, 4♥
-		2S 
+		2S 18+ HCP, 5+♦, 4♠
+			2N
+			3C
+			3D
+			3H
+			3S 
+			3N to play
 		2N 18+ HCP, no 3♥
-		3C 
+		3C 18+ HCP, 5+♦, 4+♣
+			3D ♦ support
+			3H asking for a ♥ stopper
+			3S 6+♠
+			3N to play
+			4C ♣ support
 		3D 18+ HCP, 6+♦
 		3H 15-16 HCP, 4414 or 4♥, 5+♣
 			3S asking
@@ -45,38 +56,44 @@
 		2S 12-14 HCP, 4♠
 		2N 18+ HCP, no 3♠
 		3C 18+ HCP, 5+♦, 4+♣
-				3D ♦ support
-				3H 5+♥
-				3S 6+♠
-				3N to play
-				4C ♣ support
+			3D ♦ support
+			3H 5+♥
+			3S 6+♠
+			3N to play
+			4C ♣ support
 		3D 18+ HCP, 6+♦
-				3H 5+♥
-				3S 6+♠
-				3N to play
-				4C ♣ cue bid on ♦
-		3H 18+ HCP, 5+♦, 4+♥
-				3S 6+♠
-				3N to play
-				4C ♥ support
-				4D ♦ support
+			3H 5+♥
+			3S 6+♠
+			3N to play
+			4C ♣ cue bid on ♦
+		3H 18+ HCP, 5+♦, 4♥
+			3S 6+♠
+			3N to play
+			4C ♥ support
+			4D ♦ support
 		3S 15-16 HCP, 4414 or 4♠, 5+♣
 		3N 15-17 HCP, solid 6+♣, to play
 		4C 16-17 HCP, ♦ shortness, 4♠, 5+♣
 		4D 16-17 HCP, 4414
 		4H 16-17 HCP, ♥ shortness, 4♠, 5+♣
 	1N 7-11 HCP, balanced, no 4M
-		2C
-		2D
-		2H
-		2S
-		2N
-		3C
-		3D
-		3H
-		3S 
-		3N
-		4C 
+		2C 15+ HCP, 5+♣
+			2D 5♦, not forcing
+				2N not forcing
+				3C 6+♣, not forcing
+				3D ♦ support, game forcing
+			3C 3+♣, not forcing
+			3D 5♦, game forcing
+		2D 18+ HCP, asking
+			2H 3244
+			2S 2344
+			2N 33(43)
+			3C 5♣
+			3D 5♦
+		2H 18+ HCP, 5+♥
+		2S 18+ HCP, 5+♠
+		2N 15-17 HCP, 4414
+		3N to play
 	2C 12+ HCP, 5+♦
 		2D
 		2H
