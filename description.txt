@@ -17,7 +17,22 @@
 		3C 6+♣, close to game
 		3D 6+♦
 		3H 55+ with ♥, game forcing
+			3S asking
+				3N ♠, forcing
+				4C ♣
+				4D ♦
+			3N ♠ cue bid on ♥
+			4C ♣ cue bid on ♥
+			4D ♦ cue bid on ♥
+			4H to play
 		3S 55+ ♠+m, game forcing 
+			3N asking
+				4C ♣
+				4D ♦
+			4C ♣ cue bid on ♠
+			4D ♦ cue bid on ♠
+			4H ♥ cue bid on ♠
+			4S to play
 		3N to play
 		4C 55+♣♦ 
 	1H 7+ HCP, 4+♥
@@ -96,6 +111,11 @@
 		2H 18+ HCP, 5+♥
 		2S 18+ HCP, 5+♠
 		2N 15-17 HCP, 4414
+			3C to play
+			3D "pick a major"
+			3H offering 4♥ vs 3NT
+			3S offering 4♠ vs 3NT
+			3N to play
 		3N to play
 	2C 12+ HCP, 5+♦
 		2D
@@ -232,17 +252,16 @@
 		3N
 		4C 
 	1N 7-11 HCP, no 4♠, no 3♥
-		2C
-		2D
-		2H
-		2S
-		2N
-		3C
-		3D
+		2C 4+♣
+		2D 4+♦
+		2H 11-13 HCP, 6+♥
+		2S 15-17 HCP, 4♠
+		2N 
+		3C 15-17 HCP, 5+♣
+		3D 15-17 HCP, 5+♦
 		3H
-		3S 
-		3N
-		4C 
+		3S 6+♥ 5♠, forcing
+		3N solid 6+♥, maximum, not forcing
 	2C 12+ HCP, no 5♠
 		2D
 		2H
@@ -273,17 +292,16 @@
 	4H preemptive
 1S 12-17 HCP, 5+♠
 	1N 7-11 HCP, no 3♠
-		2C
-		2D
-		2H
-		2S
-		2N
-		3C
-		3D
-		3H
+		2C 4+♣
+		2D 4+♦
+		2H 4+♥
+		2S 11-13 HCP, 6+♠
+		2N 
+		3C 15-17 HCP, 5+♣
+		3D 15-17 HCP, 5+♦
+		3H 15-17 HCP, 5+♥
 		3S 
-		3N
-		4C 
+		3N solid 6+♠, maximum, not forcing
 	2C 12+ HCP, no 5♥
 		2D
 		2H
