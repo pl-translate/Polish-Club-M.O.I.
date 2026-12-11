@@ -1,6 +1,6 @@
 &Polish Club - Jakub Andruszkiewicz and Dominik Rajtar
 1C 1) 12-14 HCP, balanced OR 2) 15+ HCP, 5+♣ OR 3) 18+ HCP any OR 4) 12-17 HCP, 4414
-	1D 1) 0-7 HCP, any OR 2) 8-11 HCP, 54+♣♦ OR 3) 8-11 HCP, 6+♣/♦ OR 16-17 HCP balanced, no 4M, no 5m
+	1D 1) 0-7 HCP, any OR 2) 8-11 HCP, 54+♣♦ OR 3) 8-11 HCP, 6+♣/♦ OR 4) 16-17 HCP balanced, no 4M, no 5m
 		1H (3)4+♥
 		1S (3)4+♠
 		1N 18-20 HCP, semibalanced
@@ -9,6 +9,8 @@
 		2H (5)6+♥, close to game
 		2S (5)6+♠, close to game
 		2N 22-23 HCP, semibalanced
+			3C Muppet Stayman
+			3D
 		3C 6+♣, close to game
 		3D 6+♦
 		3H 55+ with ♥, game forcing
@@ -42,9 +44,22 @@
 		2H 18+ HCP, 5+♥
 		2S 12-14 HCP, 4♠
 		2N 18+ HCP, no 3♠
-		3C 
+		3C 18+ HCP, 5+♦, 4+♣
+				3D ♦ support
+				3H 5+♥
+				3S 6+♠
+				3N to play
+				4C ♣ support
 		3D 18+ HCP, 6+♦
-		3H 
+				3H 5+♥
+				3S 6+♠
+				3N to play
+				4C ♣ cue bid on ♦
+		3H 18+ HCP, 5+♦, 4+♥
+				3S 6+♠
+				3N to play
+				4C ♥ support
+				4D ♦ support
 		3S 15-16 HCP, 4414 or 4♠, 5+♣
 		3N 15-17 HCP, solid 6+♣, to play
 		4C 16-17 HCP, ♦ shortness, 4♠, 5+♣
