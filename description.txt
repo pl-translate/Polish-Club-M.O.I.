@@ -239,23 +239,22 @@
 	4C splinter, forcing to 4♦
 1H 12-17 HCP, 5+♥
 	1S 7+ HCP, 4+♠
-		1N
-		2C
-		2D
-		2H
-		2S
-		2N
-		3C
-		3D
-		3H
-		3S 
-		3N
-		4C 
+		1N 12-14 HCP, (5332)
+		2C 4+♣
+		2D 4+♦
+		2H 11-13 HCP, 6+♥
+		2S 12-14 HCP, 4♠
+		2N 
+		3C 15-17 HCP, 5+♣
+		3D 15-17 HCP, 5+♦
+		3H 
+		3S 15-16 HCP, 4♠
+		3N solid 6+♥, maximum, not forcing
 	1N 7-11 HCP, no 4♠, no 3♥
 		2C 4+♣
 		2D 4+♦
 		2H 11-13 HCP, 6+♥
-		2S 15-17 HCP, 4♠
+		2S 15-17 HCP, 4+♠, not forcing
 		2N 
 		3C 15-17 HCP, 5+♣
 		3D 15-17 HCP, 5+♦
@@ -394,7 +393,7 @@
 		2S 4♠
 			2N asking, game forcing
 		2N 6+♣, no 4M, no shortness
-			3C 
+			3C not forcing
 			3D asking, game forcing
 				3H 3226
 					3S ♠
@@ -405,8 +404,22 @@
 					3N to play
 					4C ♥
 					4D ♦
-					4H ♦
+					4H ♥ cue bid on ♣
+					4H ♠ cue bid on ♣
 				3N 2236/2227
+					4C ♣
+					4D ♦
+			3H 5+♥, game forcing
+				3S ♠ cue bid on ♥
+				3N 2♥
+				4C ♣ cue bid on ♥
+				4D ♦ cue bid on ♥
+			3S 5+♠, game forcing
+				3N 2♠
+				4C ♣ cue bid on ♠
+				4D ♦ cue bid on ♠ 
+				4H ♥ cue bid on ♠
+			3N to play
 		3C 6+♣, no 4M, some shortness
 			3D asking, game forcing
 				3H ♥ shortness
@@ -425,6 +438,17 @@
 					4D ♠
 					4H cue bid on ♣
 					4S cue bid on ♣
+			3H 5+♥, game forcing
+				3S ♠ cue bid on ♥
+				3N 2-♥
+				4C ♣ cue bid on ♥
+				4D ♦ cue bid on ♥
+			3S 5+♠, game forcing
+				3N 2-♠
+				4C ♣ cue bid on ♠
+				4D ♦ cue bid on ♠ 
+				4H ♥ cue bid on ♠
+			3N to play
 		3D 6+♣, 4♦, extras
 		3H 6+♣, 4♥, extras
 		3S 6+♣, 4♠, extras
