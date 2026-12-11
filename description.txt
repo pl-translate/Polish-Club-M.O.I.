@@ -4,6 +4,57 @@
 		1H (3)4+♥
 		1S (3)4+♠
 		1N 18-20 HCP, semibalanced
+			2C Stayman
+				2D no 4M
+				2H 4♥
+				2S 4♠, no 4♥
+			2D 5+♥
+				2H no 4♥ unless 3433
+				2S 2♠, 4+♥
+					3D transfer to 3♥
+				2N 2♦, 4+♥
+					3D transfer to 3♥
+				3C 2♣, 4+♥, maximum
+					3D transfer to 3♥
+				3D no such bid
+				3H 2♣, 4+♥, minimum
+			2H 5+♠
+				2S no 4♠ unless 3433
+				2N 2♥, 4+♠
+					3H transfer to 3♠
+				3C 2♣, 4+♠
+					3H transfer to 3♠
+				3D 2♦, 4+♠, maximum
+					3H transfer to 3♠
+				3H no such bid
+				3S 2♦, 4+♠, minimum
+			2S 1) balanced, no 4M, invitational OR 2) 55+♣♦
+				2N minimum
+					3C 55+♣♦, not forcing
+				3C maximum, preference of ♣
+				3D maximum, preference of ♦
+			2N 6+♣
+				3C automatic
+					3D ♦ shortness
+					3H ♥ shortness
+					3S ♠ shortness
+			3C 6+♦
+				3D automatic
+					3H ♥ shortness
+					3S ♠ shortness
+					3N ♣ shortness, not forcing
+					4C ♣ shortness
+			3D asking for 5M
+				3H 5♥
+				3S 5♠
+				3N no 5M
+			3H 31(54)/30(64)/30(55)
+			3S 13(54)/03(64)/03(55)
+			3N to play
+			4C ♥
+			4D ♠
+			4H ♥
+			4S ♠
 		2C (5)6+♣
 		2D artificial, game forcing
 		2H (5)6+♥, close to game
