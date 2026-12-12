@@ -115,9 +115,13 @@
 		3H 15-16 HCP, 4414 or 4♥, 5+♣
 			3S asking
 				3N 2425
-				4C 
-				4D 
+				4C ♠ shortness
+				4D ♦ shortness, 5+♣
 				4H 4414
+			3N ♠ cue bid
+			4C ♣ cue bid
+			4D ♦ cue bid
+			4H to play
 		3S 16-17 HCP, ♠ shortness, 4♥, 5+♣
 		3N 15-17 HCP, solid 6+♣, to play
 		4C 16-17 HCP, ♦ shortness, 4♥, 5+♣
@@ -146,6 +150,15 @@
 			4C ♥ support
 			4D ♦ support
 		3S 15-16 HCP, 4414 or 4♠, 5+♣
+			3N asking
+				4C 4225
+				4D ♦ shortness, 5+♣
+				4H ♥ shortness
+				4S 4414
+			4C ♣ cue bid
+			4D ♦ cue bid
+			4H ♥ cue bid
+			4S to play
 		3N 15-17 HCP, solid 6+♣, to play
 		4C 16-17 HCP, ♦ shortness, 4♠, 5+♣
 		4D 16-17 HCP, 4414
@@ -159,11 +172,32 @@
 			3C 3+♣, not forcing
 			3D 5♦, game forcing
 		2D 18+ HCP, asking
-			2H 3244
-			2S 2344
+			2H 2♥
+				2S asking
+					2N 3244
+					3C 3235
+					3D 3253
+			2S 2♠
+				2N asking
+					3C 2335
+					3D 2353
+					3H 2344
 			2N 33(43)
-			3C 5♣
-			3D 5♦
+				3C asking
+					3D 3343
+					3H 3334
+			3C 3325
+				3D ♦
+				3H ♥
+				3S ♠
+				3N to play
+				4C ♣ support
+			3D 3352
+				3H ♥
+				3S ♠
+				3N to play
+				4C ♣
+				4D ♦ support
 		2H 18+ HCP, 5+♥
 		2S 18+ HCP, 5+♠
 		2N 15-17 HCP, 4414
@@ -194,15 +228,26 @@
 		3S 
 		3N
 		4C 
-	2H 6-10 HCP, 5+♠ 4+ ♥
-		2S
-		2N
-		3C
-		3D
-		3H
-		3S 
-		3N
-		4C 
+	2H 6-10 HCP, 5+♠ 4+♥
+		2S not forcing
+		2N asking, game forcing
+			3C 
+			3D
+			3H
+			3S
+			3N 
+		3C 6+♣, not forcing
+			3D 5+♥
+			3H 6+♠
+			3S 5♠, 4♥, no ♦ stopper, maximum
+				3N to play
+				4C not forcing
+			3N to play
+		3D 6+♦, game forcing
+		3H ♥ support, invitational
+		3S ♠ support, invitational
+		3N to play
+		4C 6+♣, game forcing
 	2S balanced, no 4M, invitational or 18+ HCP
 		2N
 		3C
@@ -284,7 +329,29 @@
 		3N
 		4C 
 	2D 10+ HCP, 4+♦, no 4M, forcing to 3♦
-	2H 6-10 HCP, 5+♠ 4+ ♥
+	2H 6-10 HCP, 5+♠ 4+♥
+		2S not forcing
+		2N asking, at least invitational
+			3C 5431/5440
+				3D not forcing
+				3H not forcing
+				3S not forcing
+				3N to play
+			3D 5+♥
+				3H not forcing
+				3S not forcing
+				3N to play
+			3H 6+♠
+				3S not forcing
+				3N to play
+			3S 5413/5404, minimum
+				3N to play
+			3N 5413/5404, maximum
+		3C 55+♣♦, not forcing
+		3D 6+♦, not forcing
+		3H ♥ support, invitational
+		3S ♠ support, invitational
+		3N to play
 	2S 1) balanced, no 4M, invitational to 3NT, 2) mixed raise in ♦, no 4M 3) weak hand with ♣
 	2N balanced, no 4M, invitational to 3NT
 	3C 6+♣, 2 out of 3 top ♣ honours, invitational
