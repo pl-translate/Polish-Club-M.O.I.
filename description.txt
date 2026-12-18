@@ -279,32 +279,37 @@
 	3N 13-15 HCP, balanced, no 4M, no 5m
 1D 12-17 HCP, 5+♦ or (4441) with 4♦ or 12-14 HCP 4♦5♣ 
 	1H 7+ HCP, 4+♥
-		1S
-		1N
-		2C
-		2D
-		2H
-		2S
-		2N
-		3C
-		3D
-		3H
+		1S 4♠
+		1N 
+		2C 
+		2D 11-13 HCP, 6+♦
+		2H 12-14 HCP, (3)4♥
+		2S (14)15-16 HCP, 6+♦ 3♥ or 5+♦ 4♥
+		2N 14-16 HCP, 6+♦, no 3♥, a NT oriented hand
+		3C 14-16 HCP, 55+ ♣♦
+		3D 14-16 HCP, 6+♦, no 3♥, not a NT oriented hand
+		3H 15-16 HCP, 1444/4441
 		3S 
-		3N
+		3N 15-17 HCP, solid 6+♦, to play
 		4C 
+		4D 
+		4H 5+♦ 4♥, to play
 	1S 7+ HCP, 4+♠
 		1N
 		2C
-		2D
-		2H
-		2S
-		2N
-		3C
-		3D
-		3H
-		3S 
-		3N
-		4C 
+		2D 11-13 HCP, 6+♦
+		2H 15-17 HCP, 4♥
+		2S 12-14 HCP, (3)4♠
+		2N 14-16 HCP, 6+♦ 3♠
+		3C 14-16 HCP, 55+ ♣♦
+		3D 14-16 HCP, 6+♦, no 3♠
+		3H 15-16 HCP, 5+♦ 4♠
+		3S 15-16 HCP, 4144/4441
+		3N 15-17 HCP, solid 6+♦, to play
+		4C ♣ shortness, 5+♦ 4♠, maximum 
+		4D ♥ shortness, 5+♦ 4♠, maximum 
+		4H 4144, maximum
+		4S 4441, to play
 	1N 7-11 HCP, no 4M
 		2C
 		2D
