@@ -284,16 +284,16 @@
 		2C 
 		2D 11-13 HCP, 6+♦
 		2H 12-14 HCP, (3)4♥
-		2S (14)15-16 HCP, 6+♦ 3♥ or 5+♦ 4♥
+		2S (14)15-17 HCP, 6+♦ 3♥ or 5+♦ 4♥
 		2N 14-16 HCP, 6+♦, no 3♥, a NT oriented hand
 		3C 14-16 HCP, 55+ ♣♦
 		3D 14-16 HCP, 6+♦, no 3♥, not a NT oriented hand
 		3H 15-16 HCP, 1444/4441
-		3S 
+		3S ♠ shortness, 5+♦ 4♥, maximum 
 		3N 15-17 HCP, solid 6+♦, to play
-		4C 
-		4D 
-		4H 5+♦ 4♥, to play
+		4C ♣ shortness, 5+♦ 4♥, maximum 
+		4D 1444, maximum
+		4H 4441, to play
 	1S 7+ HCP, 4+♠
 		1N
 		2C
@@ -301,7 +301,7 @@
 		2H 15-17 HCP, 4♥
 		2S 12-14 HCP, (3)4♠
 		2N 14-16 HCP, 6+♦ 3♠
-		3C 14-16 HCP, 55+ ♣♦
+		3C 14-16 HCP, 55+♣♦
 		3D 14-16 HCP, 6+♦, no 3♠
 		3H 15-16 HCP, 5+♦ 4♠
 		3S 15-16 HCP, 4144/4441
@@ -311,17 +311,16 @@
 		4H 4144, maximum
 		4S 4441, to play
 	1N 7-11 HCP, no 4M
-		2C
-		2D
-		2H
-		2S
-		2N
-		3C
-		3D
-		3H
-		3S 
-		3N
-		4C 
+		2C 12-14 HCP, 4+♣
+		2D 11-14HCP, (5)6+♦
+		2H 15-17 HCP, 4♥
+		2S 15-17 HCP, 4♠
+		2N 15-17 HCP, 4+♣
+		3C 14-16 HCP, 55+♣♦
+		3D 14-16 HCP, 6+♦
+		3H ♥ shortness, 10+ cards in minors, extreme hand
+		3S ♠ shortness, 10+ cards in minors, extreme hand
+		3N to play 
 	2C 12+ HCP, 5+♣
 		2D
 		2H
