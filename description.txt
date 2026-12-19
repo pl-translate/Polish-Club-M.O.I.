@@ -286,7 +286,7 @@
 		2H 12-14 HCP, (3)4♥
 		2S (14)15-17 HCP, 6+♦ 3♥ or 5+♦ 4♥
 		2N 14-16 HCP, 6+♦, no 3♥, a NT oriented hand
-		3C 14-16 HCP, 55+ ♣♦
+		3C 14-16 HCP, 55+♣♦
 		3D 14-16 HCP, 6+♦, no 3♥, not a NT oriented hand
 		3H 15-16 HCP, 1444/4441
 		3S ♠ shortness, 5+♦ 4♥, maximum 
@@ -322,16 +322,23 @@
 		3S ♠ shortness, 10+ cards in minors, extreme hand
 		3N to play 
 	2C 12+ HCP, 5+♣
-		2D
-		2H
-		2S
-		2N
-		3C
-		3D
-		3H
-		3S 
-		3N
-		4C 
+		2D 12-14 HCP, 5+♦
+		2H 15-17 HCP, 4♥
+		2S 15-17 HCP, 4♠
+		2N 15-17 HCP, 4441
+		3C 15-17 HCP, 5+♦, 4+♣
+			3D asking for shortness
+		 		3H ♥ shortness
+		 		3S ♠ shortness
+		 		3N no shortness
+		3D 14-16 HCP, 6+♦
+		3H 12-14 HCP, ♥ shortness, 5+♦, 4+♣
+		3S 12-14 HCP, ♠ shortness, 5+♦, 4+♣
+		3N 12-14 HCP, 4441
+			4C ♥ support
+			4D ♠ support
+			4H ♦ support, ♥ cue bid
+			4S ♦ support, ♠ cue bid
 	2D 10+ HCP, 4+♦, no 4M, forcing to 3♦
 	2H 6-10 HCP, 5+♠ 4+♥
 		2S not forcing
@@ -371,10 +378,10 @@
 		2D 4+♦
 		2H 11-13 HCP, 6+♥
 		2S 12-14 HCP, 4♠
-		2N 
+		2N 14-16 HCP, 6+♥, no 3♠
 		3C 15-17 HCP, 5+♣
 		3D 15-17 HCP, 5+♦
-		3H 
+		3H 14-16 HCP, 6+♥, 3♠
 		3S 15-16 HCP, 4♠
 		3N solid 6+♥, maximum, not forcing
 	1N 7-11 HCP, no 4♠, no 3♥
@@ -385,7 +392,7 @@
 		2N 
 		3C 15-17 HCP, 5+♣
 		3D 15-17 HCP, 5+♦
-		3H
+		3H 
 		3S 6+♥ 5♠, forcing
 		3N solid 6+♥, maximum, not forcing
 	2C 12+ HCP, no 5♠
@@ -401,10 +408,10 @@
 		4C 
 	2D 3+♥, invitational
 		2H to play
-		2S
-		2N
-		3C
-		3D
+		2S 
+		2N 
+		3C 
+		3D 
 	2H 6-10 HCP, 3+♥
 	2S 3-7 HCP, natural, preemptive
 	2N 
