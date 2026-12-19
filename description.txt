@@ -329,8 +329,8 @@
 		3C 15-17 HCP, 5+♦, 4+♣
 			3D asking for shortness
 				3H ♥ shortness
-		 		3S ♠ shortness
-		 		3N no shortness
+				3S ♠ shortness
+				3N no shortness
 		3D 14-16 HCP, 6+♦
 		3H 12-14 HCP, ♥ shortness, 5+♦, 4+♣
 		3S 12-14 HCP, ♠ shortness, 5+♦, 4+♣
