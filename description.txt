@@ -219,15 +219,6 @@
 		3N
 		4C 
 	2D 12+ HCP, 5+♣
-		2H
-		2S
-		2N
-		3C
-		3D
-		3H
-		3S 
-		3N
-		4C 
 	2H 6-10 HCP, 5+♠ 4+♥
 		2S not forcing
 		2N asking, game forcing
@@ -655,18 +646,52 @@
 	3N to play
 	4C preemptive
 2D 20-21 HCP, semibalanced
-	2H
-	2S
-	2N
-	3C
-	3D
-	3H
-	3S
-	3N
-	4C
-	4D
-	4H
-	4S
+	2H not forcing
+	2S not forcing
+	2N ♣ or 44+♥♠
+		3C automatic
+			3D 4♥, 4♠, game forcing
+			3H 4♥, 5♠, game forcing
+			3S 5♥, 4♠, game forcing
+			3N 5+♥, 5+♠, game forcing
+			4C 6+♣, game forcing
+	3C asking for a 5-card major
+		3D no 5-card major
+			3H 4+♠
+				3S 3♠
+				3N 2♠
+				4C ♣ cue bid, 4♠
+				4D ♦ cue bid, 4♠
+				4H ♥ cue bid, 4♠
+			3S transfer to 3NT
+			3N 5♥
+		3H 5♥
+			3S transfer to 3NT
+			3N ♠ cue bid, 3+♥
+			4C ♣ cue bid, 3+♥
+			4D ♦ cue bid, 3+♥
+		3S no such bid
+		3NT 5♠
+	3D 4+♥, no 4♠
+		3H 3♥
+			3S transfer to 3N
+			3N ♠ cue bid, 5+♥
+			4C ♣ cue bid, 5+♥
+			4D ♦ cue bid, 5+♥
+		3S 5♠, 2♥
+		3N 2♥, no 5♠
+		4C ♣ cue bid, 4♥
+		4D ♦ cue bid, 4♥
+	3H 4+♠, no 3♥
+		3S 3♠
+		3N 2♠
+		4C ♣ cue bid, 4♠
+		4D ♦ cue bid, 4♠
+	3S 55+♣♦, ♠ shortness
+	3N 55+♣♦, ♥ shortness, forcing
+	4C 6+♦, game forcing
+	4D 6+♥
+	4H 6+♠
 2H (5)6♥, preemptive
 	2S natural, not forcing 
 	2N asking for values
