@@ -468,7 +468,7 @@
 	4D ♦ splinter, 12-14 HCP
 	4H ♥ splinter, 12-14 HCP
 	4S preemptive
-1N 15-17 HCP, semibalanced, possible 5M or 6(7)m
+1N 15-17 HCP, semibalanced, possible 5M or 6(7)m or 54m
 	2C Stayman
 		2D no 4M
 			2H 44+ ♥♠, no more ♥ than ♠
@@ -499,9 +499,11 @@
 		2S no 4♠ unless 3433
 			2N 4+♣, game forcing
 			3C 4+♦, game forcing 
-			3D 
-			3H 
-			3S
+			3D 5+♠ 5+♥, at least invitational
+				3H not forcing
+				3S not forcing
+			3H 6+♠, at least invitational
+			3S 5♠ 4♥, game forcing
 			3NT to play
 			4C ♣ shortness, 6+♠
 			4D ♦ shortness, 6+♠
