@@ -473,6 +473,12 @@
 		2D no 4M
 			2H 44+ ♥♠, no more ♥ than ♠
 			2S 5♠, invitational
+			2N invitational
+			3C 5+♣, game forcing
+			3D 5+♦, game forcing
+			3H 4144/4045/4054
+			3S 1444/0445/0454
+			3NT to play
 		2H 4♥
 		2S 4♠, no 4♥
 	2D 5+♥
@@ -502,6 +508,11 @@
 			3D 5+♠ 5+♥, at least invitational
 				3H not forcing
 				3S not forcing
+				3N to play
+				4C 4♥
+				4D 4♠
+				4H to play
+				4S to play
 			3H 6+♠, at least invitational
 			3S 5♠ 4♥, game forcing
 			3NT to play
