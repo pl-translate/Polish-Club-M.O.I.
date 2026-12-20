@@ -471,10 +471,22 @@
 1N 15-17 HCP, semibalanced, possible 5M or 6(7)m
 	2C Stayman
 		2D no 4M
+			2H 44+ ♥♠, no more ♥ than ♠
+			2S 5♠, invitational
 		2H 4♥
 		2S 4♠, no 4♥
 	2D 5+♥
 		2H no 4♥ unless 3433
+			2S 5♥ 4♠, invitational
+			2N 4+♣, game forcing
+			3C 4+♦, game forcing 
+			3D 6+♥, at least invitational
+			3H 5♥ 4♠, game forcing
+			3S ♠ shortness, 6+♥
+			3NT to play
+			4C ♣ shortness, 6+♥
+			4D ♦ shortness, 6+♥
+			4H stronger than direct 4♣/4♥
 		2S 2♠, 4+♥
 			3D transfer to 3♥
 		2N 2♦, 4+♥
@@ -485,6 +497,16 @@
 		3H 2♣, 4+♥, minimum
 	2H 5+♠
 		2S no 4♠ unless 3433
+			2N 4+♣, game forcing
+			3C 4+♦, game forcing 
+			3D 
+			3H 
+			3S
+			3NT to play
+			4C ♣ shortness, 6+♠
+			4D ♦ shortness, 6+♠
+			4H ♥ shortness, 6+♠
+			4S stronger than direct 4♦/4♠
 		2N 2♥, 4+♠
 			3H transfer to 3♠
 		3C 2♣, 4+♠
