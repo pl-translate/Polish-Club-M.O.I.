@@ -323,8 +323,8 @@
 				3S ♠ shortness
 				3N no shortness
 		3D 14-16 HCP, 6+♦
-		3H 12-14 HCP, ♥ shortness, 5+♦, 4+♣
-		3S 12-14 HCP, ♠ shortness, 5+♦, 4+♣
+		3H 12-14 HCP, ♥ shortness, 5+♦, 4+♣ or 4♦, 5♣
+		3S 12-14 HCP, ♠ shortness, 5+♦, 4+♣ or 4♦, 5♣
 		3N 12-14 HCP, 4441
 			4C ♥ support
 			4D ♠ support
