@@ -779,5 +779,5 @@
 3D (6)7♦, preemptive
 3H (6)7♥, preemptive
 3S (6)7♠, preemptive
-3N solid 7+card minor, no outside Qs, Ks, As
+3N constructive ♥ or ♠ preempt
 7N ♣  ♦  ♥  ♠	
