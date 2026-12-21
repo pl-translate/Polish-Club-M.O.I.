@@ -95,14 +95,32 @@
 		2S 18+ HCP, 5+♦, 4♠
 			2N asking
 				3C 4054
+					3D ♠ support
+					3H ♣ support
+					3S ♠ cue bid on ♦
+					3N to play
+					4C ♣ cue bid on ♦
 				3D 6+♦
+					3H 6+♥
+					3S ♠ cue bid on ♦
+					3N to play
+					4C ♣ cue bid on ♦
 				3H 4252
+					3S 6+♥
+					3N to play
+					4C ♠ support
+					4C ♦ support
 				3S 5♠, 6+♦
+					3N to play
+					4C ♠ support
+					4D ♦ support
 				3N 4153
-			3C asking for a ♣ stopper
-			3D ♦ support
-			3H 6+♥
-			3S ♠ support
+					4C ♠ support
+					4D ♦ support
+			3C ♦ support
+			3D 6+♥
+			3H ♠ support
+			3S asking for a ♣ stopper
 			3N to play
 		2N 18+ HCP, no 3♥
 		3C 18+ HCP, 5+♦, 4+♣
