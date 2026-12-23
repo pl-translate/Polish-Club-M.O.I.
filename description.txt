@@ -226,17 +226,37 @@
 			3N to play
 		3N to play
 	2C 12+ HCP, 5+♦
-		2D
-		2H
-		2S
-		2N
-		3C
-		3D
-		3H
-		3S 
-		3N
-		4C 
+		2D 15+ HCP, 5+♣
+		2H 18+ HCP, 5+♥
+		2S 18+ HCP, 5+♠
+		2N 18+ HCP, no 5-card major, no 5+♣
+			3C 6+♦
+			3D 4♥
+			3H 4♠
+			3S 4+♣
+			3N (5332)
+		3C 12-14 HCP, no 4414
+		3D 15-17 HCP, 4414
+		3H 18+ HCP, ♥ shortness, 4+♦
+		3S 18+ HCP, ♠ shortness, 4+♦
+		3N 12-14 HCP, 4414
+		4C 18+ HCP, ♣ shortness, 4+♦
 	2D 12+ HCP, 5+♣
+		2H 18+ HCP, 5+♥
+		2S 18+ HCP, 5+♠
+		2N 18+ HCP, no 5-card major, or 15-17 HCP, 5+♣
+			3C 4+♦
+			3D 4♥
+			3H 4♠
+			3S 6+♣
+			3N (5332)
+		3C 12-14 HCP, no 4414
+		3D 15-17 HCP, 4414
+		3H 18+ HCP, ♥ shortness, 4+♣
+		3S 18+ HCP, ♠ shortness, 4+♣
+		3N 12-14 HCP, 4414
+		4C 
+		4D 18+ HCP, ♦ shortness, 4+♣
 	2H 6-10 HCP, 5+♠ 4+♥
 		2S not forcing
 		2N asking, game forcing
