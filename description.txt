@@ -398,29 +398,33 @@
 		2D 4+♦
 		2H 11-13 HCP, 6+♥
 		2S 15-17 HCP, 4+♠, not forcing
-		2N 
+		2N 14-16 HCP, 6+♥, bad suit
 		3C 15-17 HCP, 5+♣
 		3D 15-17 HCP, 5+♦
-		3H 
+		3H 14-16 HCP, 6+♥, good suit
 		3S 6+♥ 5♠, forcing
 		3N solid 6+♥, maximum, not forcing
 	2C 12+ HCP, no 5♠
-		2D
-		2H
-		2S
-		2N
-		3C
-		3D
-		3H
-		3S 
-		3N
-		4C 
+		2D minimum, no 4♠
+			2H asking
+				2S (5332)
+				2N 4+♣ 
+				3C 4+♦
+				3D 0544
+				3H 6+♥
+		2H 4+♠
+		2S 15-17 HCP, no 6♥, no 4♠, no 5-card minor
+			2N asking
+				3C 4♣
+				3D 1543
+				3H 3541
+		2N 14-16 HCP, 6+♥
+		3C 14-16 HCP, 5+♣ 
+		3D 14-16 HCP, 5+♦ 
+		3H 15-17 HCP, 5044
+		3S 14-16 HCP, 6+♥, solid suit 
 	2D 3+♥, invitational
 		2H to play
-		2S 
-		2N 
-		3C 
-		3D 
 	2H 6-10 HCP, 3+♥
 	2S 3-7 HCP, natural, preemptive
 	2N 
@@ -438,33 +442,43 @@
 		2D 4+♦
 		2H 4+♥
 		2S 11-13 HCP, 6+♠
-		2N 
+		2N 14-16 HCP, 6+♠, 3♥
 		3C 15-17 HCP, 5+♣
 		3D 15-17 HCP, 5+♦
 		3H 15-17 HCP, 5+♥
-		3S 
+		3S 14-16 HCP, 6+♠, no 3♥
 		3N solid 6+♠, maximum, not forcing
 	2C 12+ HCP, no 5♥
-		2D
-		2H
-		2S
-		2N
-		3C
-		3D
-		3H
-		3S 
-		3N
-		4C 
+		2D minimum, no 4♥
+			2H asking
+				2S (5332)
+				2N 4+♣ 
+				3C 4+♦
+				3D 5044
+				3H 6+♠
+		2H 4+♥
+		2S 15-17 HCP, no 6♠, no 4♥, no 5-card minor
+			2N asking
+				3C 4♣
+				3D 5143
+				3H 5341
+		2N 14-16 HCP, 6+♠
+		3C 14-16 HCP, 5+♣ 
+		3D 14-16 HCP, 5+♦ 
+		3H 15-17 HCP, 5044
+		3S 14-16 HCP, 6+♠, solid suit 
 	2D 12+ HCP, 5+♥
-		2H
-		2S
-		2N
-		3C
-		3D
-		3H
-		3S 
-		3N
-		4C 
+		2H ♥ support 
+		2S minimum, no ♥ support
+		2N 14-16 HCP, 6+♠
+		3C 14-16 HCP, 4+♣ 
+		3D 14-16 HCP, 4+♦ 
+		3H 4+♥, extras
+		3S 14-16 HCP, 6+♠, solid suit
+		3N 5422, minimum
+		4C 4♥, ♣ shortness, minimum
+		4D 4♥, ♦ shortness, minimum
+		4H 5422, minimum, values in ♠ and ♥
 	2H 3+♠, invitational
 	2S 6-10 HCP, 3+♠
 	2N 
