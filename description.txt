@@ -968,6 +968,9 @@
 		2N 55+♣♦
 		3C to play
 	2D 6+♥ or 6+♠
+		(x)
+			P to play
+			xx asking for a major
 		2H pass or correct
 		2S pass or correct
 		2N asking
