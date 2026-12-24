@@ -1,5 +1,27 @@
 &Polish Club - Jakub Andruszkiewicz and Dominik Rajtar
 1C 1) 12-14 HCP, balanced OR 2) 15+ HCP, 5+♣ OR 3) 18+ HCP any OR 4) 12-17 HCP, 4414
+	(1D)
+		1H 4+♥, 7+ HCP
+			1S 4+♠
+				2C 5+♣, not forcing
+				2D asking, at least invitational
+				2H 5+♥, not forcing
+			1N 12-14 HCP, no 4♥, no 4♠
+				2C 5+♣, not forcing
+				2D asking, at least invitational
+				2H to play
+		1S 4+♠, 7+ HCP
+			1N 12-14 HCP, no 4♠
+				2C 5+♣, not forcing
+				2D asking, at least invitational
+				2H 5♠, 4♥, invitational
+				2S to play
+	(1H)
+		1S 4+♠, 7+ HCP
+			1N 12-14 HCP, no 4♠
+				2C 5+♣, not forcing
+				2D 5+♦, not forcing	
+				2H asking, at least invitational
 	1D 1) 0-7 HCP, any OR 2) 8-11 HCP, 54+♣♦ OR 3) 8-11 HCP, 6+♣/♦ OR 4) 16-17 HCP balanced, no 4M, no 5m
 		1H (3)4+♥
 			1S 5+♠, 4-6 HCP
