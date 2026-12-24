@@ -104,6 +104,15 @@
 		3N to play
 		4C 55+♣♦ 
 	1H 7+ HCP, 4+♥
+		(2D)
+			2NT 15-17 HCP, 5+♣
+			3C 18+ HCP, 5+♣
+		(2H)
+			2NT 15-17 HCP, 5+♣
+			3C 18+ HCP, 5+♣		
+		(2S)
+			2NT 15-17 HCP, 5+♣
+			3C 18+ HCP, 5+♣
 		1S 4+♠, no 4♥
 			1N 7-11HCP, no 4♠, no 5♥, no 5♦, no 6♣
 			2C artificial
@@ -246,6 +255,15 @@
 		4C 16-17 HCP, ♦ shortness, 4♥, 5+♣
 		4D 16-17 HCP, 4414
 	1S 7+ HCP, 4+♠
+		(2D)
+			2NT 15-17 HCP, 5+♣
+			3C 18+ HCP, 5+♣
+		(2H)
+			2NT 15-17 HCP, 5+♣
+			3C 18+ HCP, 5+♣		
+		(2S)
+			2NT 15-17 HCP, 5+♣
+			3C 18+ HCP, 5+♣
 		1N 12-14 HCP, no 4♠
 			2C artificial
 				2D 12-14 HCP
