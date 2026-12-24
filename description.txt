@@ -432,6 +432,7 @@
 				3C 4+♦
 				3D 0544
 				3H 6+♥
+			2S ♥ support
 		2H 4+♠
 		2S 15-17 HCP, no 6♥, no 4♠, no 5-card minor
 			2N asking
