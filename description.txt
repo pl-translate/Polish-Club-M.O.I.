@@ -2,7 +2,24 @@
 1C 1) 12-14 HCP, balanced OR 2) 15+ HCP, 5+♣ OR 3) 18+ HCP any OR 4) 12-17 HCP, 4414
 	1D 1) 0-7 HCP, any OR 2) 8-11 HCP, 54+♣♦ OR 3) 8-11 HCP, 6+♣/♦ OR 4) 16-17 HCP balanced, no 4M, no 5m
 		1H (3)4+♥
+			1S 5+♠, 4-6 HCP
+			1NT 5-6 HCP, no 4+♥, (4333) or (4432) or 4144
+			2C 5-9 HCP, 5+♣
+			2D 5-9 HCP, 5+♦
+			2H 4-6 HCP, 4+♥
+			2S invitational, 54+♣♦ 
+			2NT 
+			3C invitational, 6+♣
+			3D invitational, 6+♦
 		1S (3)4+♠
+			1NT 5-6 HCP, no 4+♠, (4333) or (4432) or 1444
+			2C 5-9 HCP, 5+♣
+			2D 5-9 HCP, 5+♦
+			2H 5-6 HCP, 5+♥
+			2S 4-6 HCP, 4+♠
+			2NT invitational, 54+♣♦
+			3C invitational, 6+♣
+			3D invitational, 6+♦
 		1N 18-20 HCP, semibalanced
 			2C Stayman
 				2D no 4M
