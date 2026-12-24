@@ -949,4 +949,70 @@
 3H (6)7♥, preemptive
 3S (6)7♠, preemptive
 3N constructive ♥ or ♠ preempt
+@VS strong NT
+	2C 54+♥♠
+		(x)
+			P to play
+			xx asking for a longer major
+			2D to play
+		2D asking
+			2H not longer ♠ than ♥ 
+			2S longer ♠ than ♥
+			2NT 55♥♠, extras
+			3C 4504/5404, extras
+			3D 4540/5440, extras
+			3H 6+♥, extras
+			3S 6+♠, extras
+		2H not forcing
+		2S not forcing
+		2N 55+♣♦
+		3C to play
+	2D 6+♥ or 6+♠
+		2H pass or correct
+		2S pass or correct
+		2N asking
+			3C extras
+				3D asking
+					3H 6+♠
+					3S 6+♥
+			3D 6+♥, minimum
+			3H 6+♠, minimum
+		3C to play
+	2H 5+♥, 4+♣ or 4+♦
+		2S natural, not forcing
+		2N asking
+			3C 4♣
+			3D 4♦
+			3H 6+♥, minimum
+			3S 6+♥, extras
+			3N 0544
+			4C 5+♣, extras
+			4D 5+♦, extras
+		3C pass or correct
+		3D invitational, ♥ support
+		3H not invitational
+		3S ♠ splinter
+	2S 5+♠, 4+♣ or 4+♦
+		2N asking
+			3C 4+♣
+			3D 4+♦
+			3H 6+♠, extras
+			3S 6+♠, minimum
+			3N 5044
+			4C 5+♣, extras
+			4D 5+♦, extras
+		3C pass or correct
+		3D (5)6+♥, at least invitational
+		3H invitational, ♠ support
+		3S not invitational
+	2N 55+♣♦
+		3C to play
+		3D to play
+		3H to play
+		3S to play
+	3C natural
+	3D natural
+	3H preemptive
+	3S preemptive
+	3N to play
 7N ♣  ♦  ♥  ♠	
