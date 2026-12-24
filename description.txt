@@ -105,7 +105,42 @@
 		4C 55+♣♦ 
 	1H 7+ HCP, 4+♥
 		1S 4+♠, no 4♥
+			1N 7-11HCP, no 4♠, no 5♥, no 5♦, no 6♣
+			2C artificial
+				2D 12-14 HCP
+					2H 5♥, no 4♠, invitational
+					2S 4♠, invitational
+					2N no 5♥, no 4♠, invitational
+					3C 6♣, invitational
+					3D 6♦, invitational
+					3H 6+♥, bad suit, invitational
+					3S 
+					3N (5332), offering 3NT vs 4♥
+			2D artificial, game forcing
+			2H to play
+			2S
+			2N
+			3C
+			3D
+			3H 6+♥, good suit, invitational
 		1N 12-14 HCP, no 4♠, no 4♥
+			2C artificial
+				2D 12-14 HCP
+					2H 5♥, invitational
+					2S 
+					2N no 5♥, invitational
+					3C 6♣, invitational
+					3D 6♦, invitational
+					3H 6+♥, bad suit, invitational
+					3S 
+					3N (5332), offering 3NT vs 4♥
+			2D artificial, game forcing
+			2H to play
+			2S
+			2N less than invitational, 6+♣ or game forcing, 5♥ and 5+♣ or 5+♦
+			3C invitational, 5♥ and 5+♣
+			3D invitational, 5♥ and 5+♦
+			3H 6+♥, good suit, invitational
 		2C 15+ HCP, 5+♣
 		2D 18+ HCP, 3+♥, asking
 			2H 4♥, 5-card minor
@@ -212,6 +247,23 @@
 		4D 16-17 HCP, 4414
 	1S 7+ HCP, 4+♠
 		1N 12-14 HCP, no 4♠
+			2C artificial
+				2D 12-14 HCP
+					2H 5♠, 4♥, invitational
+					2S 5♠, no 4♥, invitational
+					2N no 5♠, invitational
+					3C 6♣, invitational
+					3D 6♦, invitational
+					3H 
+					3S 6♠, bad suit, invitational
+					3N (5332), offering 3NT vs 4♠
+			2D artificial, game forcing
+			2H 55♥♠, invitational
+			2S to play
+			2N less than invitational, 6+♣ or game forcing, 5♠ and 5+♣ or 5+♦
+			3C invitational, 5♠ and 5+♣
+			3D invitational, 5♠ and 5+♦
+			3H 6+♠, good suit, invitational
 		2C 15+ HCP, 5+♣
 		2D 18+ HCP, 3+♠, asking
 			2H 4♠, 5-card minor
@@ -427,6 +479,23 @@
 1D 12-17 HCP, 5+♦ or (4441) with 4♦ or 12-14 HCP 4♦5♣ 
 	1H 7+ HCP, 4+♥
 		1S 4♠
+			2C artificial
+				2D 12-14 HCP
+					2H 5♥, invitational
+					2S 4♠, invitational
+					2N no 5♥, invitational
+					3C 6♣, invitational
+					3D ♦ support, invitational
+					3H 6+♥, bad suit, invitational
+					3S 
+					3N (5332), offering 3NT vs 4♥
+			2D artificial, game forcing
+			2H to play
+			2S 4♠, less than invitational
+			2N less than invitational, 6+♣ or game forcing, 5♥ and 5+♣
+			3C invitational, 5♥ and 5+♣
+			3D invitational, 5♥ and ♦ support
+			3H 6+♥, good suit, invitational
 		1N 
 		2C 
 		2D 11-13 HCP, 6+♦
