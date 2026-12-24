@@ -91,6 +91,56 @@
 		1N 12-14 HCP, no 4♠, no 4♥
 		2C 15+ HCP, 5+♣
 		2D 18+ HCP, 3+♥, asking
+			2H 4♥, 5-card minor
+				2S asking
+					2N 5♣
+						3C asking
+							3D ♦ shortness
+							3H no shortness
+							3S ♠ shortness
+					3C 5♦, no shortness
+					3D 5♦, ♣ shortness
+					3H 5♦, ♠ shortness
+			2S 3433 or (4432) or (4441)
+				2NT asking
+					3D (4432)
+						3H 4+♥
+						3S 4♠
+						3N to play
+					3C 4441
+					3D 4414
+					3H 1444
+					3S 3433
+			2N 5♥
+				3C asking
+					3D 4+♦
+						3H asking
+							3S ♠ shortness
+							3N no shortness
+							4C ♣ shortness
+					3H 4+♣
+						3S asking
+							3N no shortness
+							4C ♠ shortness
+							4D ♦ shortness
+					3S 4522
+					3N (5332)
+					4C ♣ shortness, 4♠
+					4D ♦ shortness, 4♠
+			3C 6♣, 4♥
+				3H 4+♥
+			3D 6♦, 4♥
+				3H 4+♥
+			3H 6+♥, 6-9 HCP
+				3S asking
+					3N no shortness
+					4C ♣ shortness
+					4D ♦ shortness
+					4H ♠ shortness
+			3S 6+♥, 10+ HCP, ♠ shortness 
+			3N 6+♥, 10+ HCP, no shortness
+			4C 6+♥, 10+ HCP, ♣ shortness
+			4D 6+♥, 10+ HCP, ♦ shortness
 		2H 12-14 HCP, 4♥
 		2S 18+ HCP, 5+♦, 4♠
 			2N asking
@@ -148,6 +198,59 @@
 		1N 12-14 HCP, no 4♠
 		2C 15+ HCP, 5+♣
 		2D 18+ HCP, 3+♠, asking
+			2H 4♠, 5-card minor
+				2S asking
+					2N 5♣
+						3C asking
+							3D ♦ shortness
+							3H no shortness
+							3S ♥ shortness
+					3C 5♦, no shortness
+					3D 5♦, ♣ shortness
+					3H 5♦, ♥ shortness
+			2S 4333 or (4432) or (4441)
+				2NT asking
+					3D (4432)
+						3S 4+♠
+						3N to play
+					3C 4441
+					3D 4414
+					3H 4144
+					3S 4333
+			2N 5♠
+				3C asking
+					3D 4+♦
+						3H asking
+							3S ♥ shortness
+							3N no shortness
+							4C ♣ shortness
+					3H 4+♣
+						3S asking
+							3N no shortness
+							4C ♥ shortness
+							4D ♦ shortness
+					3S 5422 or 5♥
+						3N asking
+							4C ♣ shortness
+							4D ♦ shortness
+							4H 5422
+					3N (5332)
+					4C ♣ shortness, 4♥
+					4D ♦ shortness, 4♥
+			3C 6♣, 4♠
+				3H 4+♠
+			3D 6♦, 4♠
+				3H 4+♠
+			3H 6+♠, 6-9 HCP
+				3S asking
+					3N no shortness
+					4C ♣ shortness
+					4D ♦ shortness
+					4H ♥ shortness
+			3S 6+♠, 10+ HCP, ♥ shortness 
+			3N 6+♠, 10+ HCP, no shortness
+			4C 6+♠, 10+ HCP, ♣ shortness
+			4D 6+♠, 10+ HCP, ♦ shortness		
 		2H 18+ HCP, 5+♥
 		2S 12-14 HCP, 4♠
 		2N 18+ HCP, no 3♠
