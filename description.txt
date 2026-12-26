@@ -1019,19 +1019,59 @@
 		3C ♣ shortness or no shortness
 			3D asking
 				3H no shortness, no extras
+					3S ♥ support
+					3N to play
+					4C ♠
+					4D ♣
+					4H ♦
 				3S ♣ shortness
+					3N to play
+					4C ♥ support
+					4D ♠
+					4H ♦
 				3N no shortness, extras
+					4C ♥ support
+					4D ♠
+					4H ♣
+					4S ♦
 			3H to play
 				3S ♣ shortness, extras
+					3N to play
 				3N no shortness, extras
 		3D ♦ shortness
+			3H ♥ support
+			3S ♠
+			3N to play
+			4C ♣
 		3H ♠ shortness
+			3S ♥ support
+			3N to play
+			4C ♣
+			4D ♦
 		3S ♠ shortness, extras
+			3N to play
+			4C ♥ support
+			4D ♣
+			4H ♦
 	3C two-suiter, game forcing
 		3D automatic
 			3H 55+ ♠♣
+				3S ♠ support
+				3N no support
+				4C ♣ support, ♠ cue bid
+				4D ♣ support, ♦ cue bid
+				4H ♣ support, ♥ cue bid
 			3S 55+ ♠♦
+				3N no support
+				4C ♠ support
+				4D ♦ support, ♣ cue bid
+				4H ♦ support, ♥ cue bid
+				4S ♦ support, ♠ cue bid
 			3N 55+ ♦♣
+				4C choice of ♣
+				4D ♦ support, ♣ cue bid
+				4H ♦ support, ♥ cue bid
+				4S ♦ support, ♠ cue bid
 	3D ♥ support, invitational 
 	3H preemptive
 	3S splinter
@@ -1043,16 +1083,56 @@
 2S (5)6♠, preemptive
 	2N asking for shortness
 		3C ♣ shortness
-			
+			3D ♥
+			3H ♠ support
+			3S to play
+				3N extras
+			3N to play
+			4C ♦
 		3D ♦ shortness
+			3H ♥
+			3S to play
+				3N extras
+			3N to play
+			4C ♠ support
+			4D ♣ 
 		3H ♥ shortness
+			3S to play
+				3N extras
+			3N to play
+			4C ♠ support
+			4D ♣
+			4H ♦
 		3S no shortness, no extras
+			3N to play
+			4C ♥
+			4D ♠ support
+			4H ♣
+			4S ♦
 		3N no shortness, extras
+			4C ♥
+			4D ♠ support
+			4H ♣
+			4S ♦
 	3C two-suiter, game forcing
 		3D automatic
 			3H 55+ ♥♣
+				3S ♥ support
+				3N no support
+				4C ♣ support, ♠ cue bid
+				4D ♣ support, ♦ cue bid
+				4H ♣ support, ♥ cue bid
 			3S 55+ ♥♦
+				3N no support
+				4C ♥ support
+				4D ♦ support, ♣ cue bid
+				4H ♦ support, ♥ cue bid
+				4S ♦ support, ♠ cue bid
 			3N 55+ ♦♣
+				4C choice of ♣
+				4D ♦ support, ♣ cue bid
+				4H ♦ support, ♥ cue bid
+				4S ♦ support, ♠ cue bid
 	3D 5+♥, at least invitational
 		3H (1)2♥, not forcing
 		3S ♥ shortness, not forcing
