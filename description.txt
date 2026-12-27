@@ -1469,5 +1469,5 @@
 	3H preemptive
 	3S preemptive
 	3N to play
+7N ♣  ♦  ♥  ♠
 4C Change log
-7N ♣  ♦  ♥  ♠	
