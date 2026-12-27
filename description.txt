@@ -313,7 +313,7 @@
 							4H ♠ shortness
 						4D ♣ support, ♦ cue bid
 						4H ♣ support, ♥ cue bid
-						4s ♣ support, ♠ cue bid
+						4S ♣ support, ♠ cue bid
 			3C invitational, 5♥ and 5+♣
 			3D invitational, 5♥ and 5+♦
 			3H 6+♥, good suit, invitational
@@ -354,7 +354,7 @@
 							4H ♠ shortness
 						4D ♣ support, ♦ cue bid
 						4H ♣ support, ♥ cue bid
-						4s ♣ support, ♠ cue bid
+						4S ♣ support, ♠ cue bid
 			3C invitational, 5♥ and 5+♣
 			3D invitational, 5♥ and 5+♦
 			3H 6+♥, good suit, invitational
