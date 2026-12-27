@@ -1470,6 +1470,6 @@
 	3S preemptive
 	3N to play
 	4C Change log
-		27.12.26 - Dominik
-			Dodanie sekwencji
+		4D 27.12.26 - Dominik
+			4H Dodanie sekwencji
 7N ♣  ♦  ♥  ♠	
