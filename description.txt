@@ -278,10 +278,44 @@
 				3S solid 6+♠ spades
 				3N 
 			2H to play
-			2S
-			2N
-			3C
-			3D
+				2S 5233 or 5♠, 4♣ or 5♠, 4♦ or 6+♠
+					2N asking
+						3C 5♠, 4♣
+						3D 5♠, 4♦ 
+						3H 6+♠
+						3S 5233 
+				2N 18+ HCP, ♥ support
+				3C 5+♠, 5+♣
+				3D 5+♠, 5+♦
+				3H 5044
+				3S 6+♠, solid suit
+			2S less than invitational, 4♠
+			2N less than invitational, 6+♣ or game forcing, 5♥ and 5+♣ or 5+♦
+				3C automatic with 12-14HCP
+					3D 5♥, 5+♦
+						3H ♥ support
+							3S ♠ shortness
+							3N ♣ shortness
+						3S ♦ support
+							3N ♠ shortness
+							4C ♣ shortness
+						3N to play
+						4C ♦ support, ♣ cue bid
+						4D ♦ support, ♠ cue bid
+						4H ♦ support, ♥ cue bid
+					3H 5♥, 5+♣
+						3S ♥ support
+							3N ♦ shortness
+							4C ♠ shortness
+						3N to play
+						4C ♣ support
+							4D ♦ shortness
+							4H ♠ shortness
+						4D ♣ support, ♦ cue bid
+						4H ♣ support, ♥ cue bid
+						4s ♣ support, ♠ cue bid
+			3C invitational, 5♥ and 5+♣
+			3D invitational, 5♥ and 5+♦
 			3H 6+♥, good suit, invitational
 		1N 12-14 HCP, no 4♠, no 4♥
 			2C artificial
@@ -298,6 +332,29 @@
 			2H to play
 			2S
 			2N less than invitational, 6+♣ or game forcing, 5♥ and 5+♣ or 5+♦
+				3C automatic
+					3D 5♥, 5+♦
+						3H ♥ support
+							3S ♠ shortness
+							3N ♣ shortness
+						3S ♦ support
+							3N ♠ shortness
+							4C ♣ shortness
+						3N to play
+						4C ♦ support, ♣ cue bid
+						4D ♦ support, ♠ cue bid
+						4H ♦ support, ♥ cue bid
+					3H 5♥, 5+♣
+						3S ♥ support
+							3N ♦ shortness
+							4C ♠ shortness
+						3N to play
+						4C ♣ support
+							4D ♦ shortness
+							4H ♠ shortness
+						4D ♣ support, ♦ cue bid
+						4H ♣ support, ♥ cue bid
+						4s ♣ support, ♠ cue bid
 			3C invitational, 5♥ and 5+♣
 			3D invitational, 5♥ and 5+♦
 			3H 6+♥, good suit, invitational
@@ -429,7 +486,40 @@
 			2D artificial, game forcing
 			2H 55♥♠, invitational
 			2S to play
-			2N less than invitational, 6+♣ or game forcing, 5♠ and 5+♣ or 5+♦
+			2N less than invitational, 6+♣ or game forcing, 5♠ and 5+♣ or 5+♦ or 5♥
+				3C automatic
+					3D 5♠, 5+♦
+						3H ♠ support
+							3S ♣ shortness
+							3N ♥ shortness
+						3S ♦ support
+							3N ♥ shortness
+							4C ♣ shortness
+						3N to play
+						4C ♦ support, ♣ cue bid
+						4D ♦ support, ♠ cue bid
+						4H ♦ support, ♥ cue bid
+					3H 5♠, 5♥ 
+						3S ♥ support
+							3N ♦ shortness
+							4C ♣ shortness
+						3N ♠ support
+							4C ♣ shortness
+							4D ♦ shortness
+						4C ♠ support, ♣ cue bid
+						4D ♠ support, ♦ cue bid
+						4H ♠ support, ♥ cue bid
+					3S 5♠, 5+♣
+						3N to play
+						4C ♠ support
+							4D ♦ shortness
+							4H ♥ shortness
+						4D ♣ support
+							4H ♥ shortness
+							4S ♦ shortness
+						4H ♣ support, ♥ cue bid
+						4S ♣ support, ♠ cue bid
+						4N ♣ support, ♦ cue bid
 			3C invitational, 5♠ and 5+♣
 			3D invitational, 5♠ and 5+♦
 			3H 6+♠, good suit, invitational
