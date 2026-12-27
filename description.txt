@@ -1469,4 +1469,5 @@
 	3H preemptive
 	3S preemptive
 	3N to play
+	4C pierwsza zmiana co zadziala
 7N ♣  ♦  ♥  ♠
