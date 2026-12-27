@@ -913,12 +913,13 @@
 			2N asking
 				3C 4♣
 				3D 1543
+				3H 0544
 				3H 3541
 		2N 14-16 HCP, 6+♥
 		3C 14-16 HCP, 5+♣ 
 		3D 14-16 HCP, 5+♦ 
-		3H 15-17 HCP, 5044
-		3S 14-16 HCP, 6+♥, solid suit 
+		3H 14-16 HCP, 6+♥, solid suit 
+		3S ♠ shortness, 6+♥, solid suit
 	2D 3+♥, invitational
 		2H to play
 	2H 6-10 HCP, 3+♥
@@ -957,11 +958,12 @@
 			2N asking
 				3C 4♣
 				3D 5143
-				3H 5341
+				3H 5044
+				3S 5341
 		2N 14-16 HCP, 6+♠
 		3C 14-16 HCP, 5+♣ 
 		3D 14-16 HCP, 5+♦ 
-		3H 15-17 HCP, 5044
+		3H 14-16 HCP, 5+♠, 5+♥
 		3S 14-16 HCP, 6+♠, solid suit 
 	2D 12+ HCP, 5+♥
 		2H ♥ support 
