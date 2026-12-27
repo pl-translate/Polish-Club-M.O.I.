@@ -1470,3 +1470,6 @@
 	3S preemptive
 	3N to play
 7N ♣  ♦  ♥  ♠	
+Change log
+	27.12.26 - Dominik
+		Dodanie sekwencji
