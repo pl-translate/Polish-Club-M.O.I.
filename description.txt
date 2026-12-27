@@ -1470,4 +1470,3 @@
 	3S preemptive
 	3N to play
 7N ♣  ♦  ♥  ♠
-4C Change log
