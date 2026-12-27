@@ -1414,7 +1414,12 @@
 		2H not forcing
 		2S not forcing
 		2N 55+♣♦
-		3C to play
+		3C invitational with some support
+			3D minimum
+			3N maximum, no 6♥, no 6♠
+			4C maximum, 6♥
+			4D maximum, 6♠
+		3D to play
 	2D 6+♥ or 6+♠
 		(x)
 			P to play
@@ -1433,28 +1438,26 @@
 		2S natural, not forcing
 		2N asking
 			3C 4♣
+				3H invitational
+				3S invitational
 			3D 4♦
-			3H 6+♥, minimum
-			3S 6+♥, extras
-			3N 0544
-			4C 5+♣, extras
-			4D 5+♦, extras
-		3C pass or correct
-		3D invitational, ♥ support
+				3H invitational
+				3S invitational
+		3C to play
+		3D to play
 		3H not invitational
 		3S ♠ splinter
 	2S 5+♠, 4+♣ or 4+♦
 		2N asking
 			3C 4+♣
+				3H invitational
+				3S invitational
 			3D 4+♦
-			3H 6+♠, extras
-			3S 6+♠, minimum
-			3N 5044
-			4C 5+♣, extras
-			4D 5+♦, extras
-		3C pass or correct
-		3D (5)6+♥, at least invitational
-		3H invitational, ♠ support
+				3H invitational
+				3S invitational
+		3C to play
+		3D to play
+		3H to play
 		3S not invitational
 	2N 55+♣♦
 		3C to play
