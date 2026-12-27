@@ -441,6 +441,11 @@
 			3S asking for a ♣ stopper
 			3N to play
 		2N 18+ HCP, no 3♥
+			3C 4+♦
+			3D 6+♥
+			3H 4♠
+			3S 4+♣
+			3N to play
 		3C 18+ HCP, 5+♦, 4+♣
 			3D 6+♥
 			3H ♣ support
@@ -580,6 +585,11 @@
 		2H 18+ HCP, 5+♥
 		2S 12-14 HCP, 4♠
 		2N 18+ HCP, no 3♠
+			3C 4+♦
+			3D 4+♥
+			3H 6+♠
+			3S 4+♣
+			3N to play
 		3C 18+ HCP, 5+♦, 4+♣
 			3D 5+♥
 			3H 6+♠
