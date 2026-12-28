@@ -585,7 +585,7 @@
 						3S 1345
 						@afterwards: KARUZELA
 					3H 6+♠
-						3S sets ♥, ask for shortness
+						3S sets ♠, ask for shortness
 				3D 6+♣, no shortness
 					3H sets ♠
 					3S sets ♣, allows to stop at 3NT
