@@ -371,10 +371,12 @@
 					3H 6+♥
 						3S sets ♥, ask for shortness
 				3D 6+♣, no shortness
+					3H sets ♥
+					3S sets ♣, allows to stop at 3NT
 				3H 6+♣ 4♦ ♠ shortness
-					(setting suit - KARUZELA)
+					{setting suit - KARUZELA}
 				3S 6+♣ 4♦ ♥ shortness
-					(setting suit - KARUZELA)
+					@setting suit - KARUZELA
 				3NT proposition
 			2H 5+♥, possible 4♠ NF
 			2S 4♥, 4♠ NF
