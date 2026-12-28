@@ -1887,6 +1887,7 @@
 	@27.12 Dominik
 		@WAŻNE: NOWE, DODANO 1D 1H 1S 2NT 3C 3D = jako 5kierow 5trefli gf
 		@NOWE: wpisane 1C 1H 1NT 2S jako 5+pikow 6+kierów GF
+		@NOWE: koniecznie zobacz na 1C 1H 1S 2C 2S 2NT ?, czy tak się zgadza?
 		@dodanie odzywek 1C 1D 2H/S 2S/3C - góra GF
 		@1c 1M 2c dalsza licytacja,btw po 2D, czy z 6C3M31 mówimy 2M czy 2NT?
 		@podniesienia z 3 po 1D-1M oraz 1H-1S i dalsza licytacja
