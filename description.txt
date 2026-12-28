@@ -1,5 +1,5 @@
 &Polish Club - Jakub Andruszkiewicz and Dominik Rajtar
-1C 1) 12-14 HCP, balanced (possible 5♦) OR 2) 15+ HCP, 5+♣ OR 3) 18+ HCP any OR 4) 12-17 HCP, 4414
+1C 1) 12-14 HCP, balanced (possible 5♦) OR 2) 15+ HCP, 5+♣ OR 3) 18+ HCP any OR 4) 12-17 HCP, 4414; we often upgrade hands to 2) and 3)
 	(1D)
 		1H 4+♥, 7+ HCP
 			1S 4+♠
@@ -360,15 +360,22 @@
 			3H 6+♥, good suit, invitational
 		2C 15+ HCP, 5+♣
 			2D GF
-				2H 3H
-				2S 4S
-				2NT
-				3C
-				3D
-				3H
-				3S
-				3NT
-				4C
+				2H 3♥
+					2S relay
+				2S 4♠, no 3♥
+				2NT 6+♣ with shortness
+					3C ask, afterwards: setting suit - KARUZELA
+					3D 6+♥
+				3C 4♦
+					3D ask for shortness
+					3H 6+♥
+						3S sets ♥, ask for shortness
+				3D 6+♣, no shortness
+				3H 6+♣ 4♦ ♠ shortness
+					setting suit - KARUZELA
+				3S 6+♣ 4♦ ♥ shortness
+					setting suit - KARUZELA
+				3NT proposition
 			2H 5+♥, possible 4♠ NF
 			2S 4♥, 4♠ NF
 			2NT NF
