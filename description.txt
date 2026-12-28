@@ -370,6 +370,9 @@
 					3D 6+♥
 				3C 4♦
 					3D ask for shortness
+						3H 2245
+						3S 3145
+						@afterwards: KARUZELA
 					3H 6+♥
 						3S sets ♥, ask for shortness
 				3D 6+♣, no shortness
@@ -578,6 +581,9 @@
 					3H 6+♠
 				3C 4♦
 					3D ask for shortness
+						3H 2245
+						3S 1345
+						@afterwards: KARUZELA
 					3H 6+♠
 						3S sets ♥, ask for shortness
 				3D 6+♣, no shortness
