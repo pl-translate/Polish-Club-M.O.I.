@@ -566,7 +566,7 @@
 			3C invitational, 5♠ and 5+♣
 			3D invitational, 5♠ and 5+♦
 			3H 6+♠, good suit, invitational
-		2C 15+ HCP, 5+♣
+		2C 15+ HCP, 5+♣, no ♠
 			2D GF, no 5+♥
 				2H 4♥
 					2S relay
@@ -581,7 +581,7 @@
 				3D 6+♣, no shortness
 					3H sets ♠
 					3S sets ♣, allows to stop at 3NT
-					4C+ sets clubs, 4♣ is cue ♠
+					4C and onwards sets clubs, 4♣ is cue ♠
 				3H 6+♣ 4♦ ♥ shortness
 					@setting suit - KARUZELA
 				3S 6+♣ 4♦ ♠ shortness
@@ -812,7 +812,7 @@
 	3S ♠ shortness, 55+♣♦
 	3N 16-17 HCP, balanced, no 4M, no 5m
 		4C 15+ HCP, 5+♣
-1D 12-17 HCP, 5+♦ or (4441) with 4♦ or 12-14 HCP 4♦, 5♣ 
+1D 11-17 HCP, 5+♦ or (4441) with 4♦ or 11-14 HCP 4♦, 5♣ 
 	1H 7+ HCP, 4+♥
 		1S 4♠
 			2C artificial
@@ -1027,7 +1027,12 @@
 		2H to play
 	2H 6-10 HCP, 3+♥
 	2S 3-7 HCP, natural, preemptive
-	2N 
+	2N 5+♣ 5+♦ GF
+		3C sets ♣, asking for shortness
+		3D sets ♣, asking for shortness
+		3H 6+♥
+			3S sets ♥, asking for shortness
+		3S last b4 3NT
 	3C 6+♣, 2 out of 3 top ♣ honours, invitational
 	3D 6+♦, 2 out of 3 top ♦ honours, invitational
 	3H preemptive
