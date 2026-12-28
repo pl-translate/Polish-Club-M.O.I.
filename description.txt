@@ -359,6 +359,13 @@
 			3D invitational, 5♥ and 5+♦
 			3H 6+♥, good suit, invitational
 		2C 15+ HCP, 5+♣
+			2D GF
+			2H 5+♥, possible 4♠ NF
+			2S 4♥, 4♠ NF
+			2NT NF
+			3C NF
+			3D NF
+			3H 6+♥, invitational
 		2D 18+ HCP, 3+♥, asking
 			2H 4♥, 5-card minor
 				2S asking
