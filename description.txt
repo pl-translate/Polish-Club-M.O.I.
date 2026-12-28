@@ -1619,7 +1619,7 @@
 						3S NO - YOU!
 						3NT automatic
 							4C 5+♣
-							4D 5+♠
+							4D 5+♦
 							4H 3244
 							4S 2344
 					3S cue
