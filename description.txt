@@ -1444,8 +1444,43 @@
 	2S 1) balanced, no 4M, invitational OR 2) 55+♣♦
 		2N minimum
 			3C 55+♣♦, not forcing
+			3D invitational
+			3H 2155 GF
+				3S sets ♣, asking for keycards (out of 5)
+				3NT sets ♦, asking for keycards (out of 5)
+				@else cuebid; 4NT from other hand - 6 keycard BW
+			3S 1255 GF
+				3NT sets ♣, asking for keycards (out of 5)
+				4C sets ♦, asking for keycards (out of 5)
+				@else cuebid; 4NT from other hand - 6 keycard BW
+			3NT 1165/1156
+				4C sets ♣, asking for keycards (out of 5)
+				4D sets ♦, asking for keycards (out of 5)
+				@else cue; 4NT from other hand - 6 keycard BW
+			4C 2065/2056
+				4D asking for keycards (out of 5, excluding A♥)
+				@else cue; 4NT from other hand - 5 keycard BW
+			4D 0265/0256
+				4H asking for keycards (out of 5, excluding A♥)
+				@else cue; 4NT from other hand - 5 keycard BW
+			4H 5 keycards exclusion
+			4S 5 keycards exclusion
 		3C maximum, preference of ♣
+			3D asking for keycards out of 6
+			3H shortness
+			3S shortness
+			3NT to play
+			4C invite
+			4D exclusion ♠ (5 keycards)
+			4H exclusion ♥ (5 keycards)
 		3D maximum, preference of ♦
+			3H shortness
+			3S shortness
+			3NT to play
+			4C asking for keycards out of 6
+			4D invite
+			4H exclusion ♥ (5 keycards)
+			4S exclusion ♠ (5 keycards)
 	2N 6+♣
 		3C automatic
 			3D ♦ shortness
@@ -1563,52 +1598,126 @@
 	3N to play
 	4C preemptive
 2D 20-21 HCP, semibalanced
-	2H not forcing
-	2S not forcing
-	2N ♣ or 44+♥♠
+	@almost every bid is GF, only exceptions: 2H - 2S - P/ 2S - 2NT - P/ 2NT - 3C - P/ 3D - 3H - P
+	2H 4+♠
+		2S automatic
+			2NT 5+♣ 
+			3C 5+♦ 
+			3D ???? jakieś 5440, tylko które, może z młodym, a 4H 5044
+			3H 5+♠
+			3S 4♠
+			3NT ♥ splinter
+			4C ♣ splinter
+			4D ♦ splinter
+			4H ?????
+			4S mild slam-try
+	2S trf to 2NT (willing to play NT/asking for 4-5♥ and 5♠/6+♦/55+♣♦)
+		2NT automatic
+			3C ask for 5♥/♠ or 4♥
+				3D 4♥
+					3H trf to 3NT
+						3NT automatic
+							4C 5+♣
+							4D 5+♠
+							4H 3244
+							4S 2344
+					3S cue
+					3NT ♦ cue
+					4C ♣ cue
+					4D transfer to 4♥
+				3H 5♥
+					3S sets ♥
+					3NT to play
+					4C 5+♣
+					4D 5+♦
+					4H to play
+				3S 5♠
+					3NT to play
+					4C sets ♠
+					4D 5+♣
+					4H 5+♦
+					4S to play
+				3NT no 4♥ or 5♠
+					4C 5+♣
+					4D 5+♦
+					4H 3244
+					4S 2344
+			3D 6+♦
+			3H 55+♣♦ 0-1♥
+			3S 55+♣♦ 0-1♠
+			3NT to play
+			4C 6+♦ splinter ♣
+			4D 6+♦ splinter ♠
+			4H 6+♦ splinter ♥
+	2N trf to 3♣ (♣♣♣♣)
 		3C automatic
-			3D 4♥, 4♠, game forcing
-			3H 4♥, 5♠, game forcing
-			3S 5♥, 4♠, game forcing
-			3N 5+♥, 5+♠, game forcing
-			4C 6+♣, game forcing
-	3C asking for a 5-card major
-		3D no 5-card major
-			3H 4+♠
-				3S 3♠
-				3N 2♠
-				4C ♣ cue bid, 4♠
-				4D ♦ cue bid, 4♠
-				4H ♥ cue bid, 4♠
-			3S transfer to 3NT
-			3N 5♥
-		3H 5♥
-			3S transfer to 3NT
-			3N ♠ cue bid, 3+♥
-			4C ♣ cue bid, 3+♥
-			4D ♦ cue bid, 3+♥
-		3S no such bid
-		3NT 5♠
-	3D 4+♥, no 4♠
-		3H 3♥
-			3S transfer to 3N
-			3N ♠ cue bid, 5+♥
-			4C ♣ cue bid, 5+♥
-			4D ♦ cue bid, 5+♥
-		3S 5♠, 2♥
-		3N 2♥, no 5♠
-		4C ♣ cue bid, 4♥
-		4D ♦ cue bid, 4♥
-	3H 4+♠, no 3♥
-		3S 3♠
-		3N 2♠
-		4C ♣ cue bid, 4♠
-		4D ♦ cue bid, 4♠
-	3S 55+♣♦, ♠ shortness
-	3N 55+♣♦, ♥ shortness, forcing
-	4C 6+♦, game forcing
-	4D 6+♥
-	4H 6+♠
+			@to jednak jest do kitu, i mnie coś odkleiło, i albo tutaj powinno być 55 na młodych, żeby po 2S dało się pokazac 6♣+krtk
+			3D shortness
+			3H shortness
+			3S shortness
+			3N ?
+			4C ?
+			@generalnie jest mnóstwo miejsca na wszystko, tymbardziej, że teraz nieoptymalnie wykorzystujemy
+	3C 54 ♥♠ GF
+		@wygląda na to że spokojnie można zwolnić 3C, kosztem grania czasem z gorszej ręki; ewentualnie tutaj upchnąć dodatkowe ręce, jakieś 55 slamtry czy cos
+		3D show longer
+			3H ♠
+				3S after 3♠ we show shortness with positive hand
+			3S ♥ 
+				3NT to play
+				4C positive, ♥ support (extras)
+					4D retransfer
+					4H last train
+				4H to play
+		3H sets ♥, positive
+			3S no shortness
+			3NT ♦ shortness
+			4C ♣ shortness
+			4D some kind of last train
+			4H not intrested in slam
+		3S sets ♠, positive
+			3NT no shortness
+			4C ♦ shortness
+			4D ♣ shortness
+			4H some kind of last train
+			4S not intrested in slam
+		3NT to play
+		4H minimum, to play
+		4S minimum, to play
+	3D 5+♥
+		3H automatic
+			3S trf to 3NT
+				3NT 2♥
+					4C 4+♣
+						4H to play
+						4NT to play
+					4D 4+♦
+						4H to play
+						4NT to play
+					@4H/S mogłoby być 55
+				4H 3♥ minimum
+				@else cue with 3+♥
+			3NT splinter ♠
+			4C splinter ♣
+			4D splinter ♦
+			4H mild slam-try
+			@4♠+ EXCLUSIONS
+	3H 3154/3145/3055/3064/3046
+	3S 1354/1345/0355/0364/0346
+	3N 55+♥♠ 
+		4C positive, ♥ support (extras)
+			4D retransfer
+			4H last train
+		4D positive, ♠ support (extras)
+			4H retransfer
+			4S last train
+	4C 6+♥ (fast arrival or looking for cue or keycards)
+		4D extraordinary hand
+	4D 6+♠ (fast arrival or looking for cue or keycards)
+		4H extraordinary hand
+	4H to play
+	4S to play
+	4NT ♣♦ - 0 slam intrest
 2H (5)6♥, preemptive
 	2S natural, not forcing
 		2N 3♠, no shortness
@@ -1885,31 +1994,39 @@
 7N ♣  ♦  ♥  ♠
 @logi
 	@27.12 Dominik
-		@WAŻNE: NOWE, DODANO 1D 1H 1S 2NT 3C 3D = jako 5kierow 5trefli gf
-		@NOWE: wpisane 1C 1H 1NT 2S jako 5+pikow 6+kierów GF
-		@NOWE: koniecznie zobacz na 1C 1H 1S 2C 2S 2NT ?, czy tak się zgadza?
-		@dodanie odzywek 1C 1D 2H/S 2S/3C - góra GF
-		@1c 1M 2c dalsza licytacja,btw po 2D, czy z 6C3M31 mówimy 2M czy 2NT?
-		@podniesienia z 3 po 1D-1M oraz 1H-1S i dalsza licytacja
-		@dopisanie 1M - 2NT GF na młodych
-		@dodanie licytacji 1M - 2C - 2S uwzględniającej 5422 i dalsza licytacja
-		@zamieniono 1M 2C 2D 3D = (50/05)44 miejscami z 3H = 6+M
-		@dopisano że 1M 2C 3D 3H ustala kolor starszy, pyta o krtk
-		@dopisano karuzele 1M 2C 2D 3H = (50/05)44
-		@dopisano dalszą licytację po 1M 2C 2D 2H 2NT/3C - 4+m, analogicznie do tego co jest po 1M 2C 2S 
-		@dopisano dalszą licytację po 1M 2(M-1) oraz po 3/4recznym/wejściu 1M
-		@dodano 1S 2D 3H 3S pytanie o krtk
-		@dodano dalsza licytację po superacceptach po 1NT - 2D/H, zgodnie z tym co kiedyś było ustalone
-		@pozycje okołomagistrowe które zostały omówione
-		@dopisana licytacja po 1C 1H 1S 2H 3C/D - tak samo jak po 2C zamiast 2H
-		{UWAGA 1 - jak mamy 1M 2(M-1) 2(M+1) 2(M+2) = pokazującą ręke z krtk, to imo powinniśmy rozróżniać 3 a 4+fit}
-		{UWAGA 2 - realistycznie przedziały punktowe otwarc się średnio zgadzają}
-		{UWAGA 3 - magister 2D wyklucza 55, chyba że 1D 1S 1NT!}
-		{UWAGA 4 - po 1M 2C 2D 2H 2NT/3C - nie mamy jak pokazać 55; w związku z tym, proponuje 55 wyrzucić do 2S - 5332 lub 55; można też tam dać 64}
-		{UWAGA 5 - może docelowo, jak pytamy o skład, to dajemy tak, żeby się prościej uzgodniało kolory (zmiana kolejności drabinek - kolejna jakby zasada, alternatywna do "szlemikowego ustalenia koloru")}
-		{UWAGA 6 - wording zasady - kiedy mamy ustalony kolor i możemy zapytać o krtk to wtedy zgłoszenie cuebidu jest splinterem}
-		{UWAGA 7 - 1C 1H 1S 1NT 2H 2S = powinno być relayem, a 2NT z fitem}
-		{UWAGA 8 1C 1H 1S 2D 2S 3C-3H nie mają sensu, bo nie możemy mieć na 3C/D 5+; no chyba że ewentualnie gramy tak że z 55 po 1c 1h 1s nie dajemy 2nt}
-		{UWAGA 9 mieliśmy ustalone, że 1C 1H 1S 2C 3C/D - to następna odzywka jest na 6+ kierach, dopiero dwie następne pokazują fity do 55}
-		{Pytanie 1: czy nagły skok w trakcie cuebidowania do 5M to "zalicytuj szlemika jeśli masz dobre atuty"?}
-		{Pytanie 2 - jak mamy pozycje gdzie 2S jest relayem, a mamy piki które możemy uzgodnić, to wtedy 2NT jest general gf i pyta o wartości? czy uzgadnia piki? ale chyba piki po prostu uzgadniamy poprzez 3S?}
+		@Ważne/Nowe:
+			@WAŻNE: żeby przejrzeć to po 2D
+			@WAŻNE: NOWE, DODANO 1D 1H 1S 2NT 3C 3D = jako 5kierow 5trefli gf
+			@NOWE: wpisane 1C 1H 1NT 2S jako 5+pikow 6+kierów GF
+			@NOWE: koniecznie zobacz na 1C 1H 1S 2C 2S 2NT ?, czy tak się zgadza?
+		@dopisane sekwencje:
+			@dodanie odzywek 1C 1D 2H/S 2S/3C - góra GF
+			@1c 1M 2c dalsza licytacja,btw po 2D, czy z 6C3M31 mówimy 2M czy 2NT?
+			@podniesienia z 3 po 1D-1M oraz 1H-1S i dalsza licytacja
+			@dopisanie 1M - 2NT GF na młodych
+			@dodanie licytacji 1M - 2C - 2S uwzględniającej 5422 i dalsza licytacja
+			@zamieniono 1M 2C 2D 3D = (50/05)44 miejscami z 3H = 6+M
+			@dopisano że 1M 2C 3D 3H ustala kolor starszy, pyta o krtk
+			@dopisano karuzele 1M 2C 2D 3H = (50/05)44
+			@dopisano dalszą licytację po 1M 2C 2D 2H 2NT/3C - 4+m, analogicznie do tego co jest po 1M 2C 2S 
+			@dopisano dalszą licytację po 1M 2(M-1) oraz po 3/4recznym/wejściu 1M
+			@dodano 1S 2D 3H 3S pytanie o krtk
+			@dodano dalsza licytację po superacceptach po 1NT - 2D/H, zgodnie z tym co kiedyś było ustalone
+			@pozycje okołomagistrowe które zostały omówione
+			@dopisana licytacja po 1C 1H 1S 2H 3C/D - tak samo jak po 2C zamiast 2H
+			@dopisano licytacje po otwarciu 2D
+			@dopisano 1NT - 2S dalszą licytacje
+		@uwagi:
+			{UWAGA 1 - jak mamy 1M 2(M-1) 2(M+1) 2(M+2) = pokazującą ręke z krtk, to imo powinniśmy rozróżniać 3 a 4+fit}
+			{UWAGA 2 - realistycznie przedziały punktowe otwarc się średnio zgadzają}
+			{UWAGA 3 - magister 2D wyklucza 55, chyba że 1D 1S 1NT!}
+			{UWAGA 4 - po 1M 2C 2D 2H 2NT/3C - nie mamy jak pokazać 55; w związku z tym, proponuje 55 wyrzucić do 2S - 5332 lub 55; można też tam dać 64}
+			{UWAGA 5 - może docelowo, jak pytamy o skład, to dajemy tak, żeby się prościej uzgodniało kolory (zmiana kolejności drabinek - kolejna jakby zasada, alternatywna do "szlemikowego ustalenia koloru")}
+			{UWAGA 6 - wording zasady - kiedy mamy ustalony kolor i możemy zapytać o krtk to wtedy zgłoszenie cuebidu jest splinterem}
+			{UWAGA 7 - 1C 1H 1S 1NT 2H 2S = powinno być relayem, a 2NT z fitem}
+			{UWAGA 8 1C 1H 1S 2D 2S 3C-3H nie mają sensu, bo nie możemy mieć na 3C/D 5+; no chyba że ewentualnie gramy tak że z 55 po 1c 1h 1s nie dajemy 2nt}
+			{UWAGA 9 mieliśmy ustalone, że 1C 1H 1S 2C 3C/D - to następna odzywka jest na 6+ kierach, dopiero dwie następne pokazują fity do 55}
+		@naglące pytania:
+			{Pytanie 1: czy nagły skok w trakcie cuebidowania do 5M to "zalicytuj szlemika jeśli masz dobre atuty"?}
+			{Pytanie 2 - jak mamy pozycje gdzie 2S jest relayem, a mamy piki które możemy uzgodnić, to wtedy 2NT jest general gf i pyta o wartości? czy uzgadnia piki? ale chyba piki po prostu uzgadniamy poprzez 3S?}
+			{Pytanie 3 - jak w końcu uzgadniamy po ponownych transferach kolory; tak samo możemy licytować po 2D 2H 2S 2NT/3C}
