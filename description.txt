@@ -358,7 +358,7 @@
 			3C invitational, 5♥ and 5+♣
 			3D invitational, 5♥ and 5+♦
 			3H 6+♥, good suit, invitational
-		2C 15+ HCP, 5+♣
+		2C 15+ HCP, 5+♣, no 4♥
 			2D GF
 				2H 3♥
 					2S relay
@@ -373,17 +373,30 @@
 				3D 6+♣, no shortness
 					3H sets ♥
 					3S sets ♣, allows to stop at 3NT
+					4C+ sets clubs, 4♣ is cue ♠
 				3H 6+♣ 4♦ ♠ shortness
-					{setting suit - KARUZELA}
+					@setting suit - KARUZELA
 				3S 6+♣ 4♦ ♥ shortness
 					@setting suit - KARUZELA
 				3NT proposition
 			2H 5+♥, possible 4♠ NF
+				2S 4♠ F1
+					2NT NF
+					3C NF
+					3S NF
+				2NT 3145 NF
+				3C NF
+				3D 4+♦ GF
+				3H invitational
+				3S 6+♣ GF 
+					3NT to play
+					4C cue ♠
 			2S 4♥, 4♠ NF
 			2NT NF
 			3C NF
 			3D NF
 			3H 6+♥, invitational
+			@else nat
 		2D 18+ HCP, 3+♥, asking
 			2H 4♥, 5-card minor
 				2S asking
@@ -554,6 +567,34 @@
 			3D invitational, 5♠ and 5+♦
 			3H 6+♠, good suit, invitational
 		2C 15+ HCP, 5+♣
+			2D GF, no 5+♥
+				2H 4♥
+					2S relay
+				2S 3♠, no 4♥
+				2NT 6+♣ with shortness
+					3C ask, afterwards: setting suit - KARUZELA
+					3H 6+♠
+				3C 4♦
+					3D ask for shortness
+					3H 6+♠
+						3S sets ♥, ask for shortness
+				3D 6+♣, no shortness
+					3H sets ♠
+					3S sets ♣, allows to stop at 3NT
+					4C+ sets clubs, 4♣ is cue ♠
+				3H 6+♣ 4♦ ♥ shortness
+					@setting suit - KARUZELA
+				3S 6+♣ 4♦ ♠ shortness
+					@setting suit - KARUZELA
+				3NT proposition
+			2H 5+♠ 5+♥ GF
+			2S 5+♠ NF
+			2NT NF
+			3C NF
+			3D NF
+			3H ♥ splinter
+			3S 6+♠, invitational
+			@else nat
 		2D 18+ HCP, 3+♠, asking
 			2H 4♠, 5-card minor
 				2S asking
@@ -808,6 +849,27 @@
 			3D invitational, 3+♦
 		2D 11-13 HCP, 6+♦
 		2H 12-14 HCP, 4♥ or 1354/1345
+			2S relay GF
+				2NT 3♥
+					3C relay
+						3D 1345
+						3H 1354
+						@afterwards: KARUZELA
+				3C 2452
+				3D 3451
+				3H 1453
+				3S 2452 astrodół
+				3NT 3451 astrodół
+				4C 1453 astrodół
+				4D 3451 astrodół - wszystko we własnych
+				4H 1453 astrodół - wszystko we własnych
+			2NT nat, inv
+			3C nat, inv
+			3D nat, inv
+			3H nat, inv
+			3NT strong suggestion
+			4H to play
+			@else: splinters, then exclusions
 		2S (14)15-17 HCP, 6+♦ 3♥ or 5+♦ 4♥
 		2N 14-16 HCP, 6+♦, no 3♥, a NT oriented hand
 		3C 14-16 HCP, 55+♣♦
@@ -819,7 +881,7 @@
 		4D 1444, maximum
 		4H 4441, to play
 	1S 7+ HCP, 4+♠
-		1N 1453/1444/2452
+		1N 1453/1444/2452/0454
 			2H 5+♠ 4+♥, invitational
 		2C 4+♣
 			2H artificial, weak with 6+♠ or game forcing 
@@ -829,6 +891,22 @@
 			2S invitational, (5)6+♠
 		2H 15-17 HCP, 4♥
 		2S 12-14 HCP, 4♠ or 3415/3145/3154
+			2NT relay GF
+				3C 3♠
+				3D 4252
+				3H 4153
+				3S 4351
+				3NT 4252 astrodół
+				4C 4351 astrodół
+				4D 4153 astrodół
+				4H 4153 astrodół - wszystko we własnych
+				4S 4351 astrodół - wszystko we własnych
+			3C nat, inv
+			3D nat, inv
+			3H ♥ splinter
+			3S nat inv
+			3NT strong suggestion
+			@else: splinters, then exclusions
 		2N 14-16 HCP, 6+♦ 3♠
 		3C 14-16 HCP, 55+♣♦
 		3D 14-16 HCP, 6+♦, no 3♠
@@ -1496,3 +1574,16 @@
 	3N to play
 	4C pierwsza zmiana co zadziala
 7N ♣  ♦  ♥  ♠
+@logi
+	@27.12 Dominik
+		@dodanie odzywek 1C 1D 2H/S 2S/3C - góra GF
+		@1c 1M 2c dalsza licytacja,btw po 2D, czy z 6C3M31 mówimy 2M czy 2NT?
+		@podniesienia z 3 po 1D-1M oraz 1H-1S i dalsza licytacja
+		@dopisanie 1M - 2NT GF na młodych
+		@dodanie odzywek 1C 1D 2H/S 2S/3C - góra GF
+		@dodanie licytacji 1M - 2C - 2S uwzględniającej 5422 i dalsza licytacja
+		@zamieniono 1M 2C 2D 3D = (50/05)44 miejscami z 3H = 6+M
+		@dopisano że 1M 2C 3D 3H ustala kolor starszy, pyta o krtk
+		@dopisano karuzele 1M 2C 2D 3H = (50/05)44
+		@dopisano dalszą licytację po 1M 2C 2D 2H 2NT/3C - 4+m, analogicznie do tego co jest po 1M 2C 2S 
+		@dopisano dalszą licytację po 1M 2(M-1) oraz po 3/4recznym/wejściu 1M
