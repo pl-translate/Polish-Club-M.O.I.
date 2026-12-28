@@ -190,6 +190,18 @@
 					3S 5+♦, 4♥, no ♠ support, intended to play 2♦ to 12-14 HCP
 					3N 5+♦, 4♥, ♠ support, intended to play 2♦ to 12-14 HCP
 				2S 5233 or 5+♠, 4♣ or 5+♠, 4♦
+					2NT relay
+						3C 5224
+						3D 5224
+						3H 5134
+						3S 5143
+						3NT 5233
+						@czy powinno być 3C 4 trefle, a z karami dokładnie, 3S 5233
+					3C 6+♦, invitational to 12-14HCP
+					3D 6+♥
+					3H 6+♣
+					3S 5+♦, 4♥, no ♠ support, intended to play 2♦ to 12-14 HCP
+					3N 5+♦, 4♥, ♠ support, intended to play 2♦ to 12-14 HCP
 				2N 6+♠
 					3C 6+♦, invitational to 12-14HCP 
 					3D 6+♥
@@ -198,14 +210,16 @@
 						3N ♥ shortness
 						4C ♣ shortness
 						4D ♦ shortness
+						@4H onwards exclusions (excluding 4♠)
 					3S 6+♣
 					3N 5+♦, no ♠ support, intended to play 2♦ to 12-14 HCP
 					4C 5+♦, ♠ support, ♣ cue bid, intended to play 2♦ to 12-14 HCP
 					4D 5+♦, ♠ support, ♦ cue bid, intended to play 2♦ to 12-14 HCP
 					4H 5+♦, ♠ support, ♥ cue bid, intended to play 2♦ to 12-14 HCP
-					4S 5+♦, ♠ support, minimum, intended to play 2♦ to 12-14 HCP
+					4S 5+♦, 2♠, minimum, intended to play 2♦ to 12-14 HCP
 				3C 5+♠, 5+♣
 					3D 6+♥
+						3H sets ♥, asking for shortness
 					3H ♠ support
 						3S ♦ shortness
 						3N ♥ shortness
@@ -215,6 +229,7 @@
 					3N to play
 				3D 5+♠, 5+♦
 					3H 6+♥
+						3S sets ♥, asking for shortness
 					3S ♠ support
 						3N ♥ shortness
 						4C ♣ shortness
@@ -223,22 +238,28 @@
 						4D ♣ shortness
 						4H ♥ shortness
 				3H 5044
+					@afterwards: KARUZELA
 				3S solid 6+♠ spades
-				3N 
-			2D artificial, game forcing
+				3N proposition
+				4S to play
+				@else: autosplinters, followed by exclusions
+			2D artificial, game forcing, no 55
 				2H 5+♠, 3♥ or 12-14 HCP, 3♥
-					2S no 4♠ unless 5+♥
+					2S relay, no 4♠ unless 5+♥
 						2N 12-14 HCP
 						3C 4♣
+							@afterwards: same as everywhere
 						3D 4♦
+							@afterwards: same as everywhere
 						3H 6+♠
+							3S sets ♠, asking for shortness
 						3S 5332
 						3N 5323
-					2N 4♠
+					2N 4♠ 
 					3C 4♣
 					3D 4♦
 					3H 5♥
-					3S ♠ shortness, 6+♥
+					3S ♠ splinter, 6+♥
 					3N to play
 						4C 5+♠ ,4♣
 						4D 5+♠, 4♦
@@ -251,15 +272,19 @@
 				2S 5233 or 5+♠, 4♣ or 5+♠, 4♦ or 6+♠
 					2N asking
 						3C 4♣
+							@afterwards: same as everywhere
 						3D 4♦
+							@afterwards: same as everywhere
 						3H 6+♠
+							3S sets ♠, asking for shortness
 						3S 5233
 					3C 5+♣
 					3D 5+♦
 					3H 6+♥
-				2N 12-14 HCP, no 3♥
+				2N 12-14 HCP, 4243/4234, nat afterwards
 				3C 5+♠, 5+♣
 					3D 6+♥
+						3H sets ♥, asking for shortness
 					3H ♠ support
 						3S ♦ shortness
 						3N ♥ shortness
@@ -269,6 +294,7 @@
 					3N to play
 				3D 5+♠, 5+♦
 					3H 6+♥
+						3S sets ♥, asking for shortness
 					3S ♠ support
 						3N ♥ shortness
 						4C ♣ shortness
@@ -283,13 +309,25 @@
 				2S 5233 or 5♠, 4♣ or 5♠, 4♦ or 6+♠
 					2N asking
 						3C 5♠, 4♣
+							@afterwards: same as everywhere
 						3D 5♠, 4♦ 
+							@afterwards: same as everywhere
 						3H 6+♠
+							3S sets ♠, asking for shortness
 						3S 5233 
 				2N 18+ HCP, ♥ support
 				3C 5+♠, 5+♣
+					3D 6+♥ 
+						3S sets ♥, asking for shortness
+					3H sets ♠, asking for shortness
+					3S sets ♣, asking for shortness
 				3D 5+♠, 5+♦
+					3H 6+♥
+						3S sets ♥, asking for shortness
+					3S sets ♠, asking for shortness
+					4C sets ♦, asking for shortness
 				3H 5044
+					@afterwards: KARUZELA
 				3S 6+♠, solid suit
 			2S less than invitational, 4♠
 			2N less than invitational, 6+♣ or game forcing, 5♥ and 5+♣ or 5+♦
@@ -330,9 +368,21 @@
 					3H 6+♥, bad suit, invitational
 					3S 
 					3N (5332), offering 3NT vs 4♥
-			2D artificial, game forcing
+			2D artificial, game forcing, no 55
+				2H 3♥
+					2S relay
+						2NT 2344
+						3C 2335/3325
+							3D relay
+						3D 2353/3352
+							3H relay
+						3H 3334
+						3S 3343
+				2S 3244
+				2NT 3235
+				3C 3253
 			2H to play
-			2S
+			2S 5+♠ 6+♥ GF
 			2N less than invitational, 6+♣ or game forcing, 5♥ and 5+♣ or 5+♦
 				3C automatic
 					3D 5♥, 5+♦
@@ -531,7 +581,31 @@
 					3H 
 					3S 6♠, bad suit, invitational
 					3N (5332), offering 3NT vs 4♠
-			2D artificial, game forcing
+			2D artificial, game forcing, no 55
+				2H 4♥
+					2S relay
+						2NT 3442/3424
+							3C relay
+								3D 3442
+								3H 3424
+								@afterwards: KARUZELA
+						3C 2434
+						3D 2443
+						3H 3433
+						@afterwards: KARUZELA
+				2S 3♠, no 4♥
+					2NT relay
+						3C 3235/3325
+							3D relay
+						3D 3253/3352
+							3H relay
+						3H 2344
+						3S 3334
+						3NT 3343
+						@afterwards: KARUZELA
+				2NT 2344
+				3C 2335
+				3D 2353
 			2H 55♥♠, invitational
 			2S to play
 			2N less than invitational, 6+♣ or game forcing, 5♠ and 5+♣ or 5+♦ or 5♥
@@ -833,10 +907,34 @@
 					3H 6+♥, bad suit, invitational
 					3S 
 					3N (5332), offering 3NT vs 4♥
-			2D artificial, game forcing
+				2H 14+ 3♥
+				2S 4+ ♠ 5+♦
+				2NT 4144 16-17 HCP
+				3C 4054
+				3D 6+♦
+				3H 5260/5062, great hand
+					3S sets ♠, asking for shortness
+					4C sets ♦, asking for shortness
+				3S 5161
+				3NT to play
+			2D artificial, game forcing, no 55
+				2H 3♥, any shape, any strenght
+				2S 4+♠ 5+♦
+				2NT 4144
+				3C 4054
+				3D 6+♦
+				3H 5260/5062, great hand
+					3S sets ♠, asking for shortness
+					4C sets ♦, asking for shortness
+				3S 5161
+				3NT decent 6+♦, ♣ stopper, minimum
 			2H to play
 			2S 4♠, less than invitational
 			2N less than invitational, 6+♣ or game forcing, 5♥ and 5+♣
+				3C automatic
+					3D 5+♥ 5+♣ GF
+						3H sets ♥, asking for shortness
+						3S sets ♣, asking for shortness
 			3C invitational, 5♥ and 5+♣
 			3D invitational, 5♥ and ♦ support
 			3H 6+♥, good suit, invitational
@@ -890,6 +988,13 @@
 		4H 4441, to play
 	1S 7+ HCP, 4+♠
 		1N 1453/1444/2452/0454
+			2C artificial
+			2D artificial GF, ALLOWS FOR 55
+				2H 2452
+				2S 1453
+				2NT 1444
+				3C 0454
+				@2H-2NT: nat afterwards, after 3C: 3 color KARUZELA
 			2H 5+♠ 4+♥, invitational
 		2C 4+♣
 			2H artificial, weak with 6+♠ or game forcing 
@@ -1143,9 +1248,16 @@
 		2S 15-17 HCP, no 6♠, no 4♥, no 5-card minor
 			2N asking
 				3C 4♣
-				3D 5143
+					3D relay
+						3H 5224
+						3S 5314
+						3NT 5134
+						@afterwards: KARUZELA
+				3D 5242
 				3H 5044
 				3S 5341
+				3NT 5143
+				@afterwards: KARUZELA
 		2N 14-16 HCP, 6+♠
 		3C 14-16 HCP, 5+♣ 
 		3D 14-16 HCP, 5+♦ 
@@ -1240,13 +1352,41 @@
 			4D ♦ shortness, 6+♥
 			4H stronger than direct 4♣/4♥
 		2S 2♠, 4+♥
+			2NT last train to game
+			3C last train to game
 			3D transfer to 3♥
+				3H automatic
+					3S nonserious
+			3H slam try, choosing the declarer
+				3S nonserious
+			3NT to play
+			4H to play
+			@else: splinters, then exclusions
 		2N 2♦, 4+♥
+			3C last train to game
 			3D transfer to 3♥
+				3H automatic
+					3S nonserious
+			3H slam try, choosing the declarer
+				3S nonserious
+			3NT to play
+			4H to play
+			@else: splinters, then exclusions
 		3C 2♣, 4+♥, maximum
 			3D transfer to 3♥
+				3H automatic
+					3S nonserious
+			3H slam try, choosing the declarer
+				3S nonserious
+			3NT to play
+			4H to play
+			@else: splinters, then exclusions
 		3D no such bid
 		3H 2♣, 4+♥, minimum
+			3S no shortness
+			3NT splinter ♠
+			4H to play
+			@else: splinters, then exclusions
 	2H 5+♠
 		2S no 4♠ unless 3433
 			2N 4+♣, game forcing
@@ -1267,13 +1407,40 @@
 			4H ♥ shortness, 6+♠
 			4S stronger than direct 4♦/4♠
 		2N 2♥, 4+♠
+			3C last train to game
+			3D last train to game
 			3H transfer to 3♠
+				3S automatic
+					3NT nonserious
+			3S slam try, choosing the declarer
+				3NT nonserious
+			3NT to play
+			4S to play
+			@else: splinters, then exclusions
 		3C 2♣, 4+♠
+			3D last train to game
 			3H transfer to 3♠
+				3S automatic
+					3NT nonserious
+			3S slam try, choosing the declarer
+				3NT nonserious
+			3NT to play
+			4S to play
+			@else: splinters, then exclusions
 		3D 2♦, 4+♠, maximum
 			3H transfer to 3♠
+				3S automatic
+					3NT nonserious
+			3S slam try, choosing the declarer
+				3NT nonserious
+			3NT to play
+			4S to play
+			@else: splinters, then exclusions
 		3H no such bid
 		3S 2♦, 4+♠, minimum
+			3NT no shortness
+			4S to play
+			@else: splinters, then exclusions
 	2S 1) balanced, no 4M, invitational OR 2) 55+♣♦
 		2N minimum
 			3C 55+♣♦, not forcing
@@ -1718,11 +1885,12 @@
 7N ♣  ♦  ♥  ♠
 @logi
 	@27.12 Dominik
+		@WAŻNE: NOWE, DODANO 1D 1H 1S 2NT 3C 3D = jako 5kierow 5trefli gf
+		@NOWE: wpisane 1C 1H 1NT 2S jako 5+pikow 6+kierów GF
 		@dodanie odzywek 1C 1D 2H/S 2S/3C - góra GF
 		@1c 1M 2c dalsza licytacja,btw po 2D, czy z 6C3M31 mówimy 2M czy 2NT?
 		@podniesienia z 3 po 1D-1M oraz 1H-1S i dalsza licytacja
 		@dopisanie 1M - 2NT GF na młodych
-		@dodanie odzywek 1C 1D 2H/S 2S/3C - góra GF
 		@dodanie licytacji 1M - 2C - 2S uwzględniającej 5422 i dalsza licytacja
 		@zamieniono 1M 2C 2D 3D = (50/05)44 miejscami z 3H = 6+M
 		@dopisano że 1M 2C 3D 3H ustala kolor starszy, pyta o krtk
@@ -1730,8 +1898,17 @@
 		@dopisano dalszą licytację po 1M 2C 2D 2H 2NT/3C - 4+m, analogicznie do tego co jest po 1M 2C 2S 
 		@dopisano dalszą licytację po 1M 2(M-1) oraz po 3/4recznym/wejściu 1M
 		@dodano 1S 2D 3H 3S pytanie o krtk
-		{UWAGA - jak mamy 1M 2(M-1) 2(M+1) 2(M+2) = pokazującą ręke z krtk, to imo powinniśmy rozróżniać 3 a 4+fit}
-		{UWAGA2 - realistycznie przedziały punktowe otwarc się średnio zgadzają}
-		{UWAGA 3 - jak mamy pozycje gdzie 2S jest relayem, a mamy piki które możemy uzgodnić, to wtedy 2NT jest general gf i pyta o wartości? czy uzgadnia piki? ale chyba piki po prostu uzgadniamy poprzez 3S?}
+		@dodano dalsza licytację po superacceptach po 1NT - 2D/H, zgodnie z tym co kiedyś było ustalone
+		@pozycje okołomagistrowe które zostały omówione
+		@dopisana licytacja po 1C 1H 1S 2H 3C/D - tak samo jak po 2C zamiast 2H
+		{UWAGA 1 - jak mamy 1M 2(M-1) 2(M+1) 2(M+2) = pokazującą ręke z krtk, to imo powinniśmy rozróżniać 3 a 4+fit}
+		{UWAGA 2 - realistycznie przedziały punktowe otwarc się średnio zgadzają}
+		{UWAGA 3 - magister 2D wyklucza 55, chyba że 1D 1S 1NT!}
 		{UWAGA 4 - po 1M 2C 2D 2H 2NT/3C - nie mamy jak pokazać 55; w związku z tym, proponuje 55 wyrzucić do 2S - 5332 lub 55; można też tam dać 64}
 		{UWAGA 5 - może docelowo, jak pytamy o skład, to dajemy tak, żeby się prościej uzgodniało kolory (zmiana kolejności drabinek - kolejna jakby zasada, alternatywna do "szlemikowego ustalenia koloru")}
+		{UWAGA 6 - wording zasady - kiedy mamy ustalony kolor i możemy zapytać o krtk to wtedy zgłoszenie cuebidu jest splinterem}
+		{UWAGA 7 - 1C 1H 1S 1NT 2H 2S = powinno być relayem, a 2NT z fitem}
+		{UWAGA 8 1C 1H 1S 2D 2S 3C-3H nie mają sensu, bo nie możemy mieć na 3C/D 5+; no chyba że ewentualnie gramy tak że z 55 po 1c 1h 1s nie dajemy 2nt}
+		{UWAGA 9 mieliśmy ustalone, że 1C 1H 1S 2C 3C/D - to następna odzywka jest na 6+ kierach, dopiero dwie następne pokazują fity do 55}
+		{Pytanie 1: czy nagły skok w trakcie cuebidowania do 5M to "zalicytuj szlemika jeśli masz dobre atuty"?}
+		{Pytanie 2 - jak mamy pozycje gdzie 2S jest relayem, a mamy piki które możemy uzgodnić, to wtedy 2NT jest general gf i pyta o wartości? czy uzgadnia piki? ale chyba piki po prostu uzgadniamy poprzez 3S?}
