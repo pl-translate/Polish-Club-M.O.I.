@@ -566,7 +566,7 @@
 			3C invitational, 5♠ and 5+♣
 			3D invitational, 5♠ and 5+♦
 			3H 6+♠, good suit, invitational
-		2C 15+ HCP, 5+♣, no ♠
+		2C 15+ HCP, 5+♣, no 4♠
 			2D GF, no 5+♥
 				2H 4♥
 					2S relay
@@ -854,7 +854,7 @@
 					3C relay
 						3D 1345
 						3H 1354
-						@afterwards: KARUZELA
+						@afterwards: 3 color  KARUZELA
 				3C 2452
 				3D 3451
 				3H 1453
@@ -893,6 +893,11 @@
 		2S 12-14 HCP, 4♠ or 3415/3145/3154
 			2NT relay GF
 				3C 3♠
+					3D relay
+						3H 3145
+						3S 3154
+						3NT 3451
+						@afterwards: 3 color - KARUZELA after 3♥/♠, 2 color after 3NT
 				3D 4252
 				3H 4153
 				3S 4351
@@ -984,7 +989,28 @@
 		2C 4+♣
 		2D 4+♦
 		2H 11-13 HCP, 6+♥
-		2S 12-14 HCP, 4♠
+		2S 12-14 HCP, 4♠ or 3541/3514
+			2NT relay
+				3C 3♠
+					3D relay
+						3H 3514
+						3S 3541
+						@afterwards: 3 color - KARUZELA
+				3D 4522
+				3H 4531
+				3S 4513
+				3NT 4522 astrodół
+				4C 4531 astrodól
+				4D 4513 astrodół
+				4H 4531 astrodół - wszystko we własnych
+				4S 4513 astrodół - wszystko we własnych
+			3C nat, inv
+			3D nat, inv
+			3H nat, inv
+			3S nat, inv
+			3NT strong suggestion
+			4S to play
+			@else: splinters, then exclusions
 		2N 14-16 HCP, 6+♥, no 3♠
 		3C 15-17 HCP, 5+♣
 		3D 15-17 HCP, 5+♦
@@ -1007,17 +1033,37 @@
 			2H asking
 				2S (5332)
 				2N 4+♣ 
+					3C relay
+						3D 2524
+						3H 3514
+						3S 1534
+						@afterwads: KARUZELA
 				3C 4+♦
-				3D 0544
-				3H 6+♥
+					3D relay
+						3H 2542
+						3S 1543
+						3NT 3541
+						@afterwads: KARUZELA
+				3D 6+♥
+					3H sets ♥, asking for shortness
+				3H 0544
+					@afterwards: KARUZELA
 			2S ♥ support
 		2H 4+♠
+			2S relay
 		2S 15-17 HCP, no 6♥, no 4♠, no 5-card minor
 			2N asking
 				3C 4♣
-				3D 1543
+					3D relay
+						3H 2524
+						3S 1534
+						3NT 3541
+						@afterwads: KARUZELA
+				3D 2542
 				3H 0544
-				3S 3541
+				3S 1543
+				3NT 3541
+				@afterwads: KARUZELA
 		2N 14-16 HCP, 6+♥
 		3C 14-16 HCP, 5+♣ 
 		3D 14-16 HCP, 5+♦ 
@@ -1025,6 +1071,18 @@
 		3S ♠ shortness, 6+♥, solid suit
 	2D 3+♥, invitational
 		2H to play
+			2S shortness
+				2NT ask
+			2NT Balanced
+			3C ♣ - color+support
+			3D ♦ - color+support
+			3H extras
+		2S relay
+			2NT shortness
+				3C relay
+			3C ♣ - color+support
+			3D ♦ - color+support
+			3H none of the above
 	2H 6-10 HCP, 3+♥
 	2S 3-7 HCP, natural, preemptive
 	2N 5+♣ 5+♦ GF
@@ -1058,9 +1116,21 @@
 			2H asking
 				2S (5332)
 				2N 4+♣ 
+					3C relay
+						3D 5224
+						3H 5134
+						3S 5314
+						@afterwards: KARUZELA
 				3C 4+♦
-				3D 5044
-				3H 6+♠
+					3D relay
+						3H 5242
+						3S 5341
+						3NT 5143
+						@afterwards: KARUZELA
+				3D 6+♠ 
+					3H sets ♠, asking for shortness
+				3H 5044
+					@afterwards: KARUZELA
 		2H 4+♥
 		2S 15-17 HCP, no 6♠, no 4♥, no 5-card minor
 			2N asking
@@ -1074,20 +1144,39 @@
 		3H 14-16 HCP, 5+♠, 5+♥
 		3S 14-16 HCP, 6+♠, solid suit 
 	2D 12+ HCP, 5+♥
-		2H ♥ support 
-		2S minimum, no ♥ support
+		2H 3♥ 
+		2S minimum, no 3♥ 
 		2N 14-16 HCP, 6+♠
 		3C 14-16 HCP, 4+♣ 
 		3D 14-16 HCP, 4+♦ 
 		3H 4+♥, extras
+			3S asking for shortness
 		3S 14-16 HCP, 6+♠, solid suit
 		3N 5422, minimum
 		4C 4♥, ♣ shortness, minimum
 		4D 4♥, ♦ shortness, minimum
 		4H 5422, minimum, values in ♠ and ♥
 	2H 3+♠, invitational
+		2S to play
+			2NT shortness
+				3C ask
+			3C ♣ - color+support
+			3D ♦ - color+support
+			3H ??? color+support; nie ma jak pokazać ręki bal
+			3S extras
+		2NT relay
+			3C shortness
+				3D ask
+			3D ♦ - color+support
+			3H ♣ - color+support
+			3S none of the above
 	2S 6-10 HCP, 3+♠
-	2N 
+	2N 5+♣ 5+♦ GF
+		3C sets ♣, asking for shortness
+		3D sets ♣, asking for shortness
+		3H 6+♠
+			3S sets ♠, asking for shortness
+		3S last b4 3NT
 	3C 6+♣, 2 out of 3 top ♣ honours, invitational
 	3D 6+♦, 2 out of 3 top ♦ honours, invitational
 	3H 6+♥, invitational
@@ -1578,6 +1667,46 @@
 	3S preemptive
 	3N to play
 	4C pierwsza zmiana co zadziala
+@after 3/4th hand opening or overcall 1♥/♠
+	1H (9)10-17 (4)5+♥
+		1S after overcall - partner may pass with minimum
+		1NT after overcall - 8-12
+		2C 3♥, inv
+		2D 4+♥, inv
+		2H NF
+		2S after overcall - 4+♠ GF
+		2NT after overcall - 13-14
+		3C ♣ - color+support
+		3D ♦ - color+support
+		3H preempt
+	1S (9)10-17 (4)5+♠	
+		1NT after overcall - 8-12
+		2C 3♠ or 4♥2♠, inv
+			2D 11-13
+			2H 4♥, minimum
+			2S no 4♥, minimum
+			2NT no 4♥, GF
+			3H 5+♠ 4+♥ GF
+			4H autosplinter ♥
+		2D 5+♥, inv+
+			2H automatic
+				2S to play (25xx has to bid 2♠)
+				3H 6+♥ invitational
+				@else: GF
+			2S void ♥ NF
+			2NT no 55, without ♥ support GF
+			3H ♥ support, extras, invitational
+			@else: GF
+		@INV+ without ♠ support after 1♥ opening
+			2H extras, doesn't force game
+			2S minimum
+			@else GF, analogous to as above
+		2H 4+♠, inv
+		2S NF
+		2NT after overcall - 13-14
+		3C ♣ - color+support
+		3D ♦ - color+support
+		3S preempt
 7N ♣  ♦  ♥  ♠
 @logi
 	@27.12 Dominik
@@ -1592,3 +1721,9 @@
 		@dopisano karuzele 1M 2C 2D 3H = (50/05)44
 		@dopisano dalszą licytację po 1M 2C 2D 2H 2NT/3C - 4+m, analogicznie do tego co jest po 1M 2C 2S 
 		@dopisano dalszą licytację po 1M 2(M-1) oraz po 3/4recznym/wejściu 1M
+		@dodano 1S 2D 3H 3S pytanie o krtk
+		{UWAGA - jak mamy 1M 2(M-1) 2(M+1) 2(M+2) = pokazującą ręke z krtk, to imo powinniśmy rozróżniać 3 a 4+fit}
+		{UWAGA2 - realistycznie przedziały punktowe otwarc się średnio zgadzają}
+		{UWAGA 3 - jak mamy pozycje gdzie 2S jest relayem, a mamy piki które możemy uzgodnić, to wtedy 2NT jest general gf i pyta o wartości? czy uzgadnia piki? ale chyba piki po prostu uzgadniamy poprzez 3S?}
+		{UWAGA 4 - po 1M 2C 2D 2H 2NT/3C - nie mamy jak pokazać 55; w związku z tym, proponuje 55 wyrzucić do 2S - 5332 lub 55; można też tam dać 64}
+		{UWAGA 5 - może docelowo, jak pytamy o skład, to dajemy tak, żeby się prościej uzgodniało kolory (zmiana kolejności drabinek - kolejna jakby zasada, alternatywna do "szlemikowego ustalenia koloru")}
