@@ -1616,6 +1616,7 @@
 			3C ask for 5♥/♠ or 4♥
 				3D 4♥
 					3H trf to 3NT
+						3S NO - YOU!
 						3NT automatic
 							4C 5+♣
 							4D 5+♠
