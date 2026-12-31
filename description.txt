@@ -96,6 +96,68 @@
 			4S ♠
 		2C (5)6+♣
 		2D artificial, game forcing
+			2H 4-6 HCP
+				2S 5+♠
+					2NT automatic
+						3C 4♦
+						3D 4♥
+						3H 6+♠, no 4♥
+						3S 4♣
+						3NT ? nie jest to propozycja? 5440 mozna zaczac sprzedawac, chyba ze zamiast 5440 sprzedajemy autosplintery, albo moze w ogole to 3nt wlasnie to 5044, a poza tym wyzej auto
+					3C ♣ - color + ♠ support
+					3D ♦ - color + ♠ support
+					3H ♦ - color + ♠ support
+					3S ♦ splinter
+					3N ♥ splinter
+					4C ♣ splinter
+				2NT semibalanced
+				3C 5+♥ unknown 4
+					3D relay
+						3H 4♠
+							3S trf to 3NT
+							3NT ♠ support
+						3S 4♣
+						3NT 4♦
+						@coś wyżej jakieś 64 czy cos, tez 5440
+					3H 3+♥
+					@inne opcje? jakos wypada pokazać piki
+				3D 6+♥
+				3H 4♥ 5+♣/♦
+				3S 4♠ 5+♣/♦
+				3NT proposition
+				4C ♣
+				4D ♦
+				4H to play
+				4S to play
+			2S 0-3 HCP
+				3C 5+♥
+					3D relay
+					3H ♥ support; mozna tutaj to jakos zamienic
+				3D 5+♠
+					3H relay
+					3S ♠ support
+				3H 4♥ 5+♣/♦
+				3S 4♠ 5+♣/♦
+				4C ♣
+				4D ♦
+				4H to play
+				4S to play
+			2NT ♣♦ 7-11 HCP
+				3C relay
+					3D 3♥
+						3H sets ♥
+						3S relay - moze zamienic to kolejnoscia
+					3H 3♠
+						3S sets ♠
+						3NT relay
+					3S 2245
+					3NT 2254
+			3C 6+♣ 7-11 HCP
+			3D 6+♦ 7-11 HCP
+			3H 55+♣♦ 0-1♥ 7-11 HCP
+			3S 55+♣♦ 0-1♠ 7-11 HCP
+			@to nie uwzglednia rąk 5332 z ktorymi dalibysmy po prostu 1D; czy w takim razie to bedzie w 3C/D, czy w 2H, czy odzywka 3NT
+			
 		2H (5)6+♥, close to game
 			2S no ♥ support, extras GF
 			2N ♥ support, extras GF
@@ -1102,6 +1164,17 @@
 		2C 4+♣
 		2D 4+♦
 		2H 11-13 HCP, 6+♥
+			2S ASK for shortness GF
+			2NT ASK for values GF
+			3C 5+♠ 5+♣ GF
+			3D 5+♠ 5+♦ GF
+			3H invitational
+			3S 6+ invitational
+			3NT to play
+			4C splinter ♣
+			4D splinter ♦
+			4H to play
+			4S to play
 		2S 12-14 HCP, 4♠ or 3541/3514
 			2NT relay
 				3C 3♠
@@ -2012,6 +2085,48 @@
 		3C ♣ - color+support
 		3D ♦ - color+support
 		3S preempt
+@po wejściach - transfery
+ 1C
+ 	(dbl)
+ 	(1D)
+		dbl 4-5 ♥
+		1H 4-5 ♠
+		1S trf to NT or ♣
+		1NT nat NF
+		2C 54+ ♥♠
+		2D 6+ ♥ S/O or GF
+		2H 6+ ♠ S/O or GF
+		2S 6+ ♣ S/O or GF
+		2NT nat, invitational
+		3C 6+ ♣ invitational
+		3D 55+ ♥♠ invitational or slam try
+		3H 6+ ♥ invitational
+		3S 6+ ♠ invitational
+		3NT to play
+		4C 55+ ♣ and ♥/♠ GF
+		4D 55+ ♥♠
+		4H to play
+		4S to play
+	(1H)
+		dbl 4-5 ♠
+		1S trf to NT or ♣
+		1NT nat NF
+		2C (5)6+ ♦ S/O or GF
+		2D 5+♦ 4+♣
+		2H 6+ ♠ S/O or GF
+		2S 6+ ♣ S/O or GF
+		2NT nat, invitational
+		3C 6+ ♣ invitational
+		3D 6+ ♦ invitational
+		3H 55+ ♣♦ GF
+		3S 6+ ♠ invitational
+		3NT to play
+		4C 55+ ♣♠ GF
+		4D 55+ ♦♠ GF
+		4H ????
+		4S to play
+	(1S)
+	(1NT)
 7N ♣  ♦  ♥  ♠
 @logi
 	@27.12 Dominik
@@ -2051,3 +2166,7 @@
 			{Pytanie 1: czy nagły skok w trakcie cuebidowania do 5M to "zalicytuj szlemika jeśli masz dobre atuty"?}
 			{Pytanie 2 - jak mamy pozycje gdzie 2S jest relayem, a mamy piki które możemy uzgodnić, to wtedy 2NT jest general gf i pyta o wartości? czy uzgadnia piki? ale chyba piki po prostu uzgadniamy poprzez 3S?}
 			{Pytanie 3 - jak w końcu uzgadniamy po ponownych transferach kolory; tak samo możemy licytować po 2D 2H 2S 2NT/3C}
+	@31.12 Dominik
+		@dopisana dalsza licytacja po acolu 1C - 1D - 2D, wymaga dopracowania
+		@dopisana dalsza licytacja po otwarciu 3NT
+		@dopisana licytacja w sekwencji 1H - 1S - 2H
