@@ -1879,6 +1879,26 @@
 3H (6)7♥, preemptive
 3S (6)7♠, preemptive
 3N constructive ♥ or ♠ preempt
+	4C ASK4Shortness, LSF
+		4D no shortness
+			4H pass or correct
+			4NT Blackwood
+		4H ♣ shortness
+			4S to play (pass or corect)
+			4N Blackwood
+		4S ♦ shortness
+			4N Blackwood
+			5H to play (pass or corect)
+		4N ♥/♠ shortness
+			5C Blackwood
+			5H pass or corect
+		@other bids: cue
+	4D show major
+	4H to play
+	4S to play
+	4N show cue
+	5C to play
+	5D to play
 @VS strong NT
 	2C 54+♥♠
 		(x)
