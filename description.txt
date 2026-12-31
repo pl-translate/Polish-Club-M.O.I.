@@ -2107,7 +2107,7 @@ p po wejsciach - transfery (nie wiem jak tutaj sensownie dodać sekcje co sie be
 			4D 55+ ♣ and ♥/♠ GF
 			4H to play
 			4S to play
-	 	(1D) x
+		(1D) x
 			dbl 4-5 ♥
 			1H 4-5 ♠
 			1S trf to NT or ♣
