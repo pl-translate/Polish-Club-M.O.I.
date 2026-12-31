@@ -2087,7 +2087,7 @@
 		3S preempt
 p po wejsciach - transfery (nie wiem jak tutaj sensownie dodać sekcje co sie bedzie rozwijala normalnie
 	1C ----
-		(dbl)
+		(dbl) x
 			@jaki jest kod na rekontre, ale siłowa tutaj
 			1D 4-5 ♥
 			1H 4-5 ♠
