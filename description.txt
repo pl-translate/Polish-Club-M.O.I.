@@ -2086,47 +2086,47 @@
 		3D ♦ - color+support
 		3S preempt
 p po wejsciach - transfery (nie wiem jak tutaj sensownie dodać sekcje co sie bedzie rozwijala normalnie
- 1C
- 	(dbl)
- 	(1D)
-		dbl 4-5 ♥
-		1H 4-5 ♠
-		1S trf to NT or ♣
-		1NT nat NF
-		2C 54+ ♥♠
-		2D 6+ ♥ S/O or GF
-		2H 6+ ♠ S/O or GF
-		2S 6+ ♣ S/O or GF
-		2NT nat, invitational
-		3C 6+ ♣ invitational
-		3D 55+ ♥♠ invitational or slam try
-		3H 6+ ♥ invitational
-		3S 6+ ♠ invitational
-		3NT to play
-		4C 55+ ♣ and ♥/♠ GF
-		4D 55+ ♥♠
-		4H to play
-		4S to play
-	(1H)
-		dbl 4-5 ♠
-		1S trf to NT or ♣
-		1NT nat NF
-		2C (5)6+ ♦ S/O or GF
-		2D 5+♦ 4+♣
-		2H 6+ ♠ S/O or GF
-		2S 6+ ♣ S/O or GF
-		2NT nat, invitational
-		3C 6+ ♣ invitational
-		3D 6+ ♦ invitational
-		3H 55+ ♣♦ GF
-		3S 6+ ♠ invitational
-		3NT to play
-		4C 55+ ♣♠ GF
-		4D 55+ ♦♠ GF
-		4H ????
-		4S to play
-	(1S)
-	(1NT)
+	1C
+	 	(dbl)
+	 	(1D)
+			dbl 4-5 ♥
+			1H 4-5 ♠
+			1S trf to NT or ♣
+			1NT nat NF
+			2C 54+ ♥♠
+			2D 6+ ♥ S/O or GF
+			2H 6+ ♠ S/O or GF
+			2S 6+ ♣ S/O or GF
+			2NT nat, invitational
+			3C 6+ ♣ invitational
+			3D 55+ ♥♠ invitational or slam try
+			3H 6+ ♥ invitational
+			3S 6+ ♠ invitational
+			3NT to play
+			4C 55+ ♣ and ♥/♠ GF
+			4D 55+ ♥♠
+			4H to play
+			4S to play
+		(1H)
+			dbl 4-5 ♠
+			1S trf to NT or ♣
+			1NT nat NF
+			2C (5)6+ ♦ S/O or GF
+			2D 5+♦ 4+♣
+			2H 6+ ♠ S/O or GF
+			2S 6+ ♣ S/O or GF
+			2NT nat, invitational
+			3C 6+ ♣ invitational
+			3D 6+ ♦ invitational
+			3H 55+ ♣♦ GF
+			3S 6+ ♠ invitational
+			3NT to play
+			4C 55+ ♣♠ GF
+			4D 55+ ♦♠ GF
+			4H ????
+			4S to play
+		(1S)
+		(1NT)
 7N ♣  ♦  ♥  ♠
 @logi
 	@27.12 Dominik
