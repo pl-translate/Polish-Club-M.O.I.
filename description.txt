@@ -2107,7 +2107,7 @@ p po wejsciach - transfery (nie wiem jak tutaj sensownie dodać sekcje co sie be
 			4D 55+ ♣ and ♥/♠ GF
 			4H to play
 			4S to play
-	 	(1D)
+	 	(1D) x
 			dbl 4-5 ♥
 			1H 4-5 ♠
 			1S trf to NT or ♣
@@ -2126,7 +2126,7 @@ p po wejsciach - transfery (nie wiem jak tutaj sensownie dodać sekcje co sie be
 			4D 55+ ♥♠
 			4H to play
 			4S to play
-		(1H)
+		(1H) x
 			dbl 4-5 ♠
 			1S trf to NT or ♣
 			1NT nat NF
@@ -2144,7 +2144,7 @@ p po wejsciach - transfery (nie wiem jak tutaj sensownie dodać sekcje co sie be
 			4D 55+ ♦♠ GF
 			4H ????
 			4S to play
-		(1S)
+		(1S) x
 			dbl 4♥
 			1NT nat NF
 			2C (5)6+ ♦ S/O or GF
@@ -2161,7 +2161,7 @@ p po wejsciach - transfery (nie wiem jak tutaj sensownie dodać sekcje co sie be
 			4D 55+ ♦♥ GF
 			4H to play
 			@gdzieś młode? 2NT może jednak by zwolnić?
-		(1NT)
+		(1NT) x
 7N ♣  ♦  ♥  ♠
 @logi
 	@27.12 Dominik
