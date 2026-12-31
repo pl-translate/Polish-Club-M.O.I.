@@ -2086,7 +2086,7 @@
 		3D ♦ - color+support
 		3S preempt
 p po wejsciach - transfery (nie wiem jak tutaj sensownie dodać sekcje co sie bedzie rozwijala normalnie
-	1C
+	1C ----
 		(dbl)
 	 	(1D)
 			dbl 4-5 ♥
@@ -2186,3 +2186,4 @@ p po wejsciach - transfery (nie wiem jak tutaj sensownie dodać sekcje co sie be
 		@dopisana dalsza licytacja po acolu 1C - 1D - 2D, wymaga dopracowania
 		@dopisana dalsza licytacja po otwarciu 3NT
 		@dopisana licytacja w sekwencji 1H - 1S - 2H
+		@wpisane pierwsze pozycje transferowe
