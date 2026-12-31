@@ -2162,6 +2162,16 @@ p po wejsciach - transfery (nie wiem jak tutaj sensownie dodać sekcje co sie be
 			4H to play
 			@gdzieś młode? 2NT może jednak by zwolnić?
 		(1NT) x
+			dbl penalty
+			2C ♥♠
+			2D ♥
+			2H ♠
+			2S 6+ ♣/♦
+			2NT ♣♦
+			3C 7+♣
+			3D 7+♦
+			3H 7+♥
+			3S 7+♠
 7N ♣  ♦  ♥  ♠
 @logi
 	@27.12 Dominik
