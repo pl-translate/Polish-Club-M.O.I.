@@ -2085,7 +2085,7 @@
 		3C ♣ - color+support
 		3D ♦ - color+support
 		3S preempt
-p po wejsciach - transfery (nie wiem jak tutaj sensownie dodać sekcje co sie bedzie rozwijala normalnie
+@po wejsciach - transfery (nie wiem jak tutaj sensownie dodać sekcje co sie bedzie rozwijala normalnie
 	1C ----
 		(dbl) x
 			@jaki jest kod na rekontre, ale siłowa tutaj
